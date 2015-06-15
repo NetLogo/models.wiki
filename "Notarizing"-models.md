@@ -15,7 +15,7 @@ All this information is stored directly in the model file.
 
 Here are the main things about which you need to know:
 
-- The [legal snippet]() is needed to specify some of this information.
+- The [legal snippet](#the-legal-snippet) is needed to specify some of this information.
 - Once you have a legal snippet, this information can be automatically generated using the [Notarizer]().
 - Once the information is generated, [automated tests]() check that it is not accidentally modified.
 
