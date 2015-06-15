@@ -78,4 +78,11 @@ There are no options to notarize a single model (although you could do it from t
 
 # The automated tests
 
-(TODO)
+Any time a commit is pushed to the `models` repo, Travis CI should run the automated tests. Travis sends an email to the committer if tests fail, but you can also see the results at https://travis-ci.org/NetLogo/models.
+
+The tests we are interested in here are defined in https://github.com/NetLogo/models/blob/master/src/test/scala/org/nlogo/models/LegalInformationTests.scala.
+
+If `"Model file should be identical to output of Notarizer"` fails, there are two possibilities:
+
+- The model is wrong. Just re-notarize it. (See [above]().)
+- The Notarizer is wrong. [Ask](https://github.com/NetLogo/models/issues/new) Nicolas to fix it.
