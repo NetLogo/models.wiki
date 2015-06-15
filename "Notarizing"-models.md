@@ -62,7 +62,19 @@ Some models are automatically handled specially, depending on their name or the 
 
 # The Notarizer
 
-(TODO)
+There three main reasons why you would need to run the Notarizer:
+
+- To notarize a new model;
+- To undo accidental changes to a model's notarized info;
+- To update all models after a change to the way they should be notarized.
+
+In any case, it should be as simple as running:
+
+    ./sbt "test:runMain org.nlogo.models.Notarizer"
+
+from the `models` repo.
+
+There are no options to notarize a single model (although you could do it from the Scala console): since all models should always match the output of the notarizer, it's better to run it on all models and catch any discrepancies right away (usually with `git diff`). It runs quick anyway.
 
 # The automated tests
 
