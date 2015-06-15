@@ -27,7 +27,9 @@ The legal snippet tells the Notarizer and the automated test what copyright and 
 
 Since it is an HTML comment, it will only be shown when the info tab is in "edit" mode.
 
-Here is the regex used to validate the format of the snippet: `<!-- (\d\d\d\d)( \d\d\d\d)?(( \w+)*)( Cite: .*)? -->`.
+Here is the regex used to validate the format of the snippet:
+
+    <!-- (\d\d\d\d)( \d\d\d\d)?(( \w+)*)( Cite: .*)? -->
 
 The content of the legal snippet is as follows:
 
