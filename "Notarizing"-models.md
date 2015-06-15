@@ -16,8 +16,8 @@ All this information is stored directly in the model file.
 Here are the main things about which you need to know:
 
 - The [legal snippet](#the-legal-snippet) is needed to specify some of this information.
-- Once you have a legal snippet, this information can be automatically generated using the [Notarizer]().
-- Once the information is generated, [automated tests]() check that it is not accidentally modified.
+- Once you have a legal snippet, this information can be automatically generated using the [Notarizer](#the-notarizer).
+- Once the information is generated, [automated tests](#the-automated-tests) check that it is not accidentally modified.
 
 # The legal snippet
 
@@ -84,5 +84,5 @@ The tests we are interested in here are defined in https://github.com/NetLogo/mo
 
 If `"Model file should be identical to output of Notarizer"` fails, there are two possibilities:
 
-- The model is wrong. Just re-notarize it. (See [above]().)
+- The model is wrong. Just re-notarize it. (See [above](#the-notarizer).)
 - The Notarizer is wrong. [Ask](https://github.com/NetLogo/models/issues/new) Nicolas to fix it.
