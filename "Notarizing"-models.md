@@ -62,7 +62,7 @@ Some models are automatically handled specially, depending on their name or the 
 
 # The Notarizer
 
-There three main reasons why you would need to run the Notarizer:
+There are three main reasons why you would need to run the Notarizer:
 
 - To notarize a new model;
 - To undo accidental changes to a model's notarized info;
