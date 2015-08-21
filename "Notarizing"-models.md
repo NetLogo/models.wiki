@@ -72,7 +72,7 @@ There are three main reasons why you would need to run the Notarizer:
 
 In any case, it should be as simple as running:
 
-    ./sbt "test:runMain org.nlogo.models.Notarizer"
+    ./sbt "run Notarizer"
 
 from the `models` repo.
 
