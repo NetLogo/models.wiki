@@ -43,8 +43,8 @@ Is there a book or paper that describes how the model is supposed to work and wh
 
 ## Stopping the go button
 
-Does the model have a natural stopping point, for example, when all the turtles are dead? If so, the "go" button should unpress itself if the model reaches that point, using the stop command.
-If the "go" button uses stop to stop itself, the stopping check should be at the top of the go procedure, not the bottom.
+Does the model have a natural stopping point, for example, when all the turtles are dead? If so, the "go" button should unpress itself if the model reaches that point, using the `stop` command.
+If the "go" button uses `stop` to stop itself, the stopping check should be at the top of the `go` procedure, not the bottom.
 
 This is wrong:
 ```
@@ -63,7 +63,7 @@ end
 
 That way even if the user tries to press "go" again, nothing will happen. They shouldn't be able to force the model to step forward by repeatedly pressing "go" (especially since in some models that might cause bad behavior, such as a runtime error).
 
-There is a second reason the stop condition must come first in the procedure, which is that is how BehaviorSpace expects it to be if you want the stop command in the go procedure to stop a BehaviorSpace model run and still have the final state of the model included in the results.
+There is a second reason the stop condition must come first in the procedure, which is that is how BehaviorSpace expects it to be if you want the `stop` command in the `go` procedure to stop a BehaviorSpace model run and still have the final state of the model included in the results.
 Not all models have natural stopping conditions (such as all the turtles being dead) — many models just run forever and therefore have no need for added code like this.
 
 ## All slider combinations work
@@ -72,7 +72,7 @@ Some models have setup procedures that take values from several sliders. In the 
 
 ## HubNet Setup
 
-hubnet-reset should only be called in STARTUP not in SETUP. SETUP should not destroy any information needed to communicate with clients. If the teacher needs to kick out all the client s/he can use the RESET-INTERFACE button in the Control Center which you may want to point out in the info tab.
+`hubnet-reset` should only be called in `startup` not in `setup`. `setup` should not destroy any information needed to communicate with clients. If the teacher needs to kick out all the client s/he can use the RESET-INTERFACE button in the Control Center which you may want to point out in the info tab.
 
 # Interface tab
 
@@ -84,7 +84,7 @@ Try to lay things out in such a way that if the user wants to make the world and
 
 ## Snap to grid
 
-NetLogo now includes a "snap to grid" feature, under the Edit menu. Use this when creating or moving GUI widgets. This makes it easier to ensure that widgets are of the same size, or that they're aligned. The settings is saved with the model.
+NetLogo includes a "snap to grid" feature, under the Edit menu. Use this when creating or moving GUI widgets. This makes it easier to ensure that widgets are of the same size, or that they're aligned. The settings is saved with the model.
 
 Keep in mind, however, that ["snap to grid" doesn't work when zoomed in](https://github.com/NetLogo/NetLogo/issues/296), so you may want to press <kbd>Ctrl</kbd><kbd>0</kbd> before moving widgets around.
 
@@ -354,7 +354,7 @@ In NetLogo 4.x, a `setup-plot` procedure was not necessary in 90%+ of models. Fo
 
 ## Plot the initial state!
 
-If you are using ticks, you are probably calling reset-ticks at the end of your setup procedure. reset-ticks calls setup-plots and update-plots, and so you will automatically be plotting the initial state. However, if you are not using ticks, and are calling setup-plots and update-plots, then the rest of this section must be read and handled correctly. 
+If you are using ticks, you are probably calling `reset-ticks` at the end of your `setup` procedure. `reset-ticks` calls `setup-plots` and `update-plots`, and so you will automatically be plotting the initial state. However, if you are not using ticks, and are calling `setup-plots` and `update-plots`, then the rest of this section must be read and handled correctly. 
 
 The following bug is common, in fact nearly ubiquitous, in StarLogoT, NetLogo 4.x models and 5.0 models that don't use ticks. Please check for it. Many models use the following pattern to do plotting:
 ```
@@ -369,7 +369,7 @@ to go
 end
 ```
 
-The bug is that the initial state of the system is never plotted! What should be the first point in your plots, never gets drawn. Check for this bug, and if you see it, fix it by adding a call to `update-plots` at the end of setup.
+The bug is that the initial state of the system is never plotted! What should be the first point in your plots, never gets drawn. Check for this bug, and if you see it, fix it by adding a call to `update-plots` at the end of `setup`.
 
 # BehaviorSpace
 
