@@ -107,7 +107,7 @@ That being said, do try to apply the following guidelines:
 
 ## Avoid long lines
 
-I haven't yet started enforcing it systematically, but I'm thinking of adopting an 85 chars per line limit for library models (https://github.com/NetLogo/models/issues/111). Why 85? Because that was the de facto limit for Uri's IABM textbook (longer lines were wrapped, often in weird ways, by MIT's typesetters). And the library should be consistent. Having shorter lines has lots of advantages anyway:
+I haven't yet started enforcing it systematically, but I'm thinking of adopting an 85 chars per line limit for library models (https://github.com/NetLogo/models/issues/111). Why 85? Because that was the limit for the IABM textbook and the library should be consistent. Having shorter lines has lots of advantages anyway:
 
   - You can zoom in the code (using <kbd>Ctrl</kbd>-<kbd>+</kbd>) and still see complete lines.
   - It makes it easier to view side-by-side diffs on GitHub or in your local diff tool (something I use all the time).
