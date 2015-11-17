@@ -2,6 +2,8 @@ Note: Those are the coding guidelines that we (loosely) try to apply to new or r
 
 ***
 
+(Please also see the separate [[Style Guide]].)
+
 NetLogo code (and HubNet activities) has multiple purposes. The code must be functional, but it should also be readable to someone who wants to know what the exact rules of the model are. Every model should also be a good code example since people use our models to learn how to program and base their own models off them. Ideally, all of the code in every model in the Models Library should be technically, stylistically, and visually exemplary, because looking at our models is one of the main ways that NetLogo users learn how to code and learn what good code looks like.
 
 Below are a lot of specific dos and don'ts for NetLogo code, but it's not an exhaustive list. When you're checking out a model, please do your best to make sure that the code (including comments) is the best possible code that you can make it.
