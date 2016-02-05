@@ -118,6 +118,12 @@ I haven't yet started enforcing it systematically, but I'm thinking of adopting 
   - It encourages good practices like breaking up a long expression into a few local variable and/or reporters.
   - It just generally reads better.
 
+Do you want a good trick to make it easier to follow that rule? Use a ruler! Paste this into your:
+
+    ;-----------------------------------------------------------------------------------;
+
+That's 85 characters long.
+
 ## Use only one command per line
 
 Code like:
