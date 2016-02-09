@@ -111,7 +111,7 @@ That being said, do try to apply the following guidelines:
 
 I haven't yet started enforcing it systematically, but I'm thinking of adopting an 85 chars per line limit for library models (https://github.com/NetLogo/models/issues/111). Why 85? Because that was the limit for the IABM textbook and the library should be consistent. Having shorter lines has lots of advantages anyway:
 
-  - You can zoom in the code (using <kbd>Ctrl</kbd>-<kbd>+</kbd>) and still see complete lines.
+  - You can zoom in the code (using <kbd>Ctrl</kbd>-<kbd>+</kbd>) and still see complete lines (very useful when teaching, amongst other things).
   - It makes it easier to view side-by-side diffs on GitHub or in your local diff tool (something I use all the time).
   - You can keep your NetLogo window small if you want to (I often work with NetLogo and a terminal or an editor side by side).
   - It makes it easier to quote a piece of code in a blog post, a paper, or something like that.
