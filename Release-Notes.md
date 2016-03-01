@@ -107,6 +107,10 @@ All models:
 - Widened notes that were truncated in the interface tab on Linux
 - Shortened lines of code longer than 170 characters
 
+# 5.3.0
+
+The primary reason for this release was to update NetLogo to work with Java 8. Beyond that, there were no major changes.
+
 # 5.2.1
 
 The models library has been upgraded in 5.2.1. In particular, for users of the "Introduction to Agent-Based Modeling" textbook by Wilensky and Rand, the library contains the latest versions of the textbook models and the code corresponds with the second printing of the textbook.
@@ -168,7 +172,7 @@ All models:
 - Stripped trailing whitespace in code and info tabs
 - Converted many models to tick-based updates: Sierpinski Simple 3D, Ask Ordering Example, Box Drawing Example, Breed Procedures Example, Case Conversion Example, Color Chart Example, File Input Example, HSB and RGB Example, Info Tab Example, Link Breeds Example, Link Lattice Example, Matrix Example, Moore & Von Neumann Example, Neighborhoods Example, Network Import Example, One Turtle Per Patch Example, Patch Clusters Example, Profiler Example, Random Seed Example, Scatter Example, GasLab with Sound, Musical Phrase Example, Percussion Workbench, Table Example, Transparency Example, User Interaction Example, Sound Workbench, CC Atmosphere, CC Rusting Reaction, 4 Blocks Stalagmites, 4 Block Two Stalagmites, Run Result Example, Simple Viral Marketing, Optical Illusions, BeeSmart - Hive Finding, Merge Sort, PD Basic.
 
-5.2.0
+# 5.2.0
 
 NetLogo 5.2 has a wealth of new and revised models.
 
