@@ -323,3 +323,31 @@ Minorly Improved Models:
 * Bug Hunters Competition
 * Perceptron (now named "Artificial Neural Net - Perceptron")
 * Simple Kinetics 1
+
+# 5.0.3
+
+* Oil Cartel: fix so plots in clients work
+* Unverified models reviewed and updated to Sample Models: Flocking Vee Formations, GasLab Circular Particles, Language Change, Perceptron
+* new BEAGLE Evolution models: DNA Protein Synthesis
+* new Connected Chemistry model: Reversible Reaction
+
+# 5.0.2
+
+* new BEAGLE Evolution models: DNA Replication Fork, Fish Spotters
+* new Connected Chemistry models: Gas Combustion, Rusting Reaction,
+Solid Combustion
+
+# 5.0.1
+
+* new social science model: Hotelling's Law
+* new BEAGLE Evolution models: Bird Breeders, Bug Hunters Competition,
+  Critter Designers, Fish Tank Genetic Drift
+
+# 5.0
+
+- new Sample Models: Sandpile, Lightning, Osmotic Pressure,
+Robby the Robot, Preferential Attachment 3D
+- new Curricular Models: Bug Hunt Consumers, Bug Hunt Predators
+and Invasive Species, Plant Speciation, epiDEM Basic, epiDEM
+Travel and Control, Connected Chemistry Atmosphere
+- new Code Examples: Info Tab Example, GoGoMonitorSimple
