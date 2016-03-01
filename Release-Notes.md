@@ -301,3 +301,25 @@ Improved models:
 * Traffic Two Lanes
 * Virus (Biology)
 * Wolf Sheep Predation
+
+# 5.0.4
+
+New Models:
+* Biology: Membrane Formation
+* Math: Voronoi - Emergent
+
+Promoted / Majorly Improved Models:
+* Artificial Neural Net (now named "Artificial Neural Net - Multilayer")
+* Chemical Equilibrium
+* Dice
+* Grain Growth
+* Hotelling's Law
+* Sandpile
+
+Minorly Improved Models:
+* AIDS
+* Bird Breeders
+* Bug Hunters Camouflage
+* Bug Hunters Competition
+* Perceptron (now named "Artificial Neural Net - Perceptron")
+* Simple Kinetics 1
