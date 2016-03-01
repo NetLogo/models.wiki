@@ -279,3 +279,25 @@ Improved Models:
 
 New Model:
 * K-Means Clustering
+
+# 5.0.5
+
+Improved models:
+
+* Artificial Neural Net - Multilayer
+* Connected Chemistry curricular models
+* Dining Philosophers
+* DNA Protein Synthesis
+* File Input Example
+* File Output Example
+* Giant Component
+* Intersecting Links Example
+* Membrane Formation
+* Party
+* Preferential Attachment
+* Sample Stalagmite
+* Traffic Basic
+* Traffic Grid
+* Traffic Two Lanes
+* Virus (Biology)
+* Wolf Sheep Predation
