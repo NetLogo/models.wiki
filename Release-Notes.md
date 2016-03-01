@@ -266,3 +266,16 @@ New and Revised Code examples:
 - Palette Example: new code example
 
 All HubNet models are now listed in the HubNet Activities folder.
+
+# 5.1
+
+Improved Models:
+
+* Ants
+* Connected Chemistry 7 Ideal Gas Law — no longer contains "dark particles”
+* Life 3D
+* Fireflies
+* Conic Sections 2
+
+New Model:
+* K-Means Clustering
