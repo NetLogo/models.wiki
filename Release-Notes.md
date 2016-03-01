@@ -1,5 +1,9 @@
 # 5.3.1
 
+NetLogo 5.3.1 includes a significant number of revised and improved models.
+
+There are also two new folders under Sample Models: a Psychology folder (that includes the new Piaget-Vygotsky Game model) and a Philosophy folder (that includes the new Signaling Game model).
+
 New models:
 - BeeSmart HubNethttps://github.com/NetLogo/NetLogo/wiki/Release-notes
 - Piaget-Vygotsky Game
@@ -102,3 +106,64 @@ All models:
 - Disabled buttons until ticks start when they were causing runtime errors
 - Widened notes that were truncated in the interface tab on Linux
 - Shortened lines of code longer than 170 characters
+
+# 5.2.1
+
+The models library has been upgraded in 5.2.1. In particular, for users of the "Introduction to Agent-Based Modeling" textbook by Wilensky and Rand, the library contains the latest versions of the textbook models and the code corresponds with the second printing of the textbook.
+
+Revised Sample Models:
+- Altruism: improved info tab
+- Ant Lines: improved code
+- Artificial Anasazi: changed default map view to "zones"
+- Chemical Equilibrium: adjusted color scheme for color blindness
+- Cooperation: improved info tab
+- Daisyworld: fixed slider display
+- Divide the Cake: improved info tab
+- Heat Diffusion: improved info tab
+- Hydrogen Diffusion 3D: moved plotting code to plot, improved code formatting, and fixed truncated labels on Linux
+- Lennard-Jones: improved code
+- N-Bodies: improved info tab
+- PD Basic Evolutionary: disabled GO until ticks start
+- Sandpile, Robby the Robot: fixed broken CC0 image in info tab
+- Segregation: improved info tab
+- Simple Kinetics 2 and 3: improved info tab
+- Traffic Grid, GridLock HubNet, GridLock HubNet Alternate: prevented runtime error with speed limit of zero
+
+Revised Curricular Models:
+- 4 Block Stalagmites: fixed runtime error
+- 4 Block Two Stalagmites: improved info tab; fixed runtime error
+- Bug Hunt Disruptions: fixed runtime error
+- Bug Hunter Competition HubNet: fixed compilation error
+- Fish Spotters HubNet: now uses new version of `approximate-hsb`
+- Ising: improved interface and improved view updates speed
+- Tijuana Bordertowns: removed deprecated primitives, improved code
+- Urban Suite - Tijuana Bordertowns: fixed runtime error
+
+Revised Code Examples:
+- Lottery Example: now plotting mean number of wins per turtle size
+- Myself Example: converted turtle buttons to observer buttons
+- Network Import Example: added note regarding Networks extension in info tab
+
+Revised IABM Textbook models:
+* Chapter 2:
+  - Simple Economy: improved histogram plot
+* Chapter 3:
+  - Fire Simple Extension 2 and 3: updated with revised code from the textbook
+  - Segregation Simple, 1, 2 and 3: improved code
+* Chapter 5:
+  - Agentset Efficiency: now using different labels for green patches in `go-2`
+  - Preferential Attachment Simple: added degree distribution plot; improved coloring, code and into tab, and interface layout
+  - Random Network: added `reset-ticks` in `setup` to enable buttons, turned off world wrapping
+  - Traffic Basic Adaptive: improved the main algorithm
+* Chapter 8:
+  - Run Example: added `reset-ticks` in `setup` to enable buttons
+  - Traffic Grid Goal: prevented potential runtime error with speed limit of zero
+
+New IABM Textbook model:
+- Traffic Basic Adaptive Individuals: a solution to exploration 20 from chapter 5
+
+All models:
+- Fixed broken URLs in info tabs
+- Fixed typos
+- Stripped trailing whitespace in code and info tabs
+- Converted many models to tick-based updates: Sierpinski Simple 3D, Ask Ordering Example, Box Drawing Example, Breed Procedures Example, Case Conversion Example, Color Chart Example, File Input Example, HSB and RGB Example, Info Tab Example, Link Breeds Example, Link Lattice Example, Matrix Example, Moore & Von Neumann Example, Neighborhoods Example, Network Import Example, One Turtle Per Patch Example, Patch Clusters Example, Profiler Example, Random Seed Example, Scatter Example, GasLab with Sound, Musical Phrase Example, Percussion Workbench, Table Example, Transparency Example, User Interaction Example, Sound Workbench, CC Atmosphere, CC Rusting Reaction, 4 Blocks Stalagmites, 4 Block Two Stalagmites, Run Result Example, Simple Viral Marketing, Optical Illusions, BeeSmart - Hive Finding, Merge Sort, PD Basic.
