@@ -167,3 +167,98 @@ All models:
 - Fixed typos
 - Stripped trailing whitespace in code and info tabs
 - Converted many models to tick-based updates: Sierpinski Simple 3D, Ask Ordering Example, Box Drawing Example, Breed Procedures Example, Case Conversion Example, Color Chart Example, File Input Example, HSB and RGB Example, Info Tab Example, Link Breeds Example, Link Lattice Example, Matrix Example, Moore & Von Neumann Example, Neighborhoods Example, Network Import Example, One Turtle Per Patch Example, Patch Clusters Example, Profiler Example, Random Seed Example, Scatter Example, GasLab with Sound, Musical Phrase Example, Percussion Workbench, Table Example, Transparency Example, User Interaction Example, Sound Workbench, CC Atmosphere, CC Rusting Reaction, 4 Blocks Stalagmites, 4 Block Two Stalagmites, Run Result Example, Simple Viral Marketing, Optical Illusions, BeeSmart - Hive Finding, Merge Sort, PD Basic.
+
+5.2.0
+
+NetLogo 5.2 has a wealth of new and revised models.
+
+New models:
+- Artificial Anasazi
+- Bacteria Food Hunt
+- Bacteria Hunt Speeds
+- BeeSmart - Hive Finding
+- Bug Hunt Disruptions
+- Bug Hunt Environmental Changes
+- Bug Hunt Predators and Invasive Species - Two Regions
+- Hydrogen Diffusion 3D
+- Lennard-Jones
+- Paths
+
+There are 46 new models in the new IABM Textbook folder. These models are used in the new textbook by Wilensky and Rand.
+- Turtles Circling Simple
+- Ants Simple
+- Heroes and Cowards
+- Life Simple
+- Simple Economy
+- 4 DLA extensions
+- 4 El Farol Extensions
+- 4 Fire Extensions
+- 4 Segregation Extensions
+- 5 Wolf Sheep Extensions
+- Agentset Efficiency
+- Agentset Ordering
+- Communication-T-T Network Example
+- Preferential Attachment Simple
+- Random Network
+- Traffic Basic Adaptive
+- Traffic Basic Utility
+- Traffic Grid Goal
+- Spread of Disease
+- Voting Component Verification
+- Voting Sensitivity Analysis
+- Arduino Example
+- Disease With Android Avoidance HubNet
+- Example HubNet
+- Run Example
+- Run Result Example
+- Simple Machine Learning
+- Simple Viral Marketing
+- Ticket Sales
+- Sandpile Simple
+
+There are 5 new models in the new Alternate Visualizations folder:
+- Ethnocentrism - Alternative Visualization
+- Flocking - Alternative Visualizations
+- Heat Diffusion - Alternative visualization
+- Virus - Alternative Visualization
+- Virus - Circle Visualization
+
+Promoted models (no longer unverified):
+- Honeycomb
+- Minority Game
+- Oil Cartel
+
+Revised models:
+- AIDS: fixed probability in infection procedure
+- Bug Hunters Camouflage: improved code and info tab
+- CC Reversible Reaction: fixed bug in hydrogen setup
+- Climate Change: corrected info tab
+- Connected Chemistry: all models now have the same variable names
+- DaisyWorld: updated link in info tab
+- El Farol: improved comments and info tab
+- Ethnocentrism: corrected  info tab and updated GUI
+- Fireflies: improved visualization
+- Gas Lab 2nd Law: revised a plot
+- HSB code example: now uses new primitives
+- Life 3D: updated visualization
+- Prisoners Dilemma - HubNet: corrected  info tab
+- Segregation: revised visualization, code and info tab
+- Series Circuit: updated info tab
+- Slime: Improved visualization
+- Tabonuco Yagrumo Hybrid: updated info tab
+- Tabonuco Yagrumo: updated info tab
+- Virus: revised code and info tab
+- Wolf Sheep Predation: refined info tab
+
+New and Revised Code examples:
+- GasLab With Sound: updated info tab
+- GoGoMonitor: updated for new gogo extension
+- GoGoMonitorSerial: updated for new gogo-serial extension
+- GoGoMonitorSimple: updated for new gogo extension
+- GoGoMonitorSimpleSerial: updated for new gogo-serial extension
+- HSB and RGB Example: updated for new primitives
+- Many Regions Example: new code example
+- Mouse Example: now uses tick-based updates
+- Palette Example: new code example
+
+All HubNet models are now listed in the HubNet Activities folder.
