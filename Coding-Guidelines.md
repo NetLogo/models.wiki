@@ -36,7 +36,7 @@ Any turtle or patch procedure should be commented as follows:
 
 ```
 to move ; turtle procedure
-  fd 1
+  forward 1
 end
 ```
 
@@ -44,7 +44,7 @@ If it's an observer procedure, it's not necessary to say so explicitly:
 
 ```
 to go
-  ask turtles [move]
+  ask turtles [ move ]
 end
 ```
 
