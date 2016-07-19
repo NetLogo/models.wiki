@@ -52,7 +52,7 @@ The content of the legal snippet is as follows:
 
 ## Special cases
 
-(This section needs a lot more detail. Look at [the code](https://github.com/NetLogo/models/blob/master/src/test/scala/org/nlogo/models/LegalInfo.scala) if needed.)
+(This section needs a lot more detail. Look at [the code](https://github.com/NetLogo/models/blob/master/src/main/scala/org/nlogo/models/LegalInfo.scala) if needed.)
 
 Some models are automatically handled specially, depending on their name or the folder that they're in. Here is a short list:
 
