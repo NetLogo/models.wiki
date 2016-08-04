@@ -173,7 +173,7 @@ E.g.:
 
 Global variables are an endless source of errors and they make a model much harder to understand. They should only be used as a last resort. Avoid them like the plague if you can!
 
-The main problem with global variables is that they can be modified from anywhere in your program (including plot or widget code) so it's hard to reason about the values that they can possibly hold at any particular time.
+In a nutshell: the main problem with global variables is that they can be modified from anywhere in your program (including plot or widget code) so it's hard to reason about the values that they can possibly hold at any particular time. Here is a more detailed explanation if you are interested: [Why you should probably avoid global variables in NetLogo](https://gist.github.com/nicolaspayette/8051fa9c289897c4bf97c4d6abf3386d).
 
 Their use can often be avoided by passing parameters around.
 
