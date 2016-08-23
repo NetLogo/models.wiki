@@ -249,3 +249,7 @@ The `all?` primitive is useful to avoid double negations. Prefer `all? turtles [
 ## Initialize your variables
 
 NetLogo initializes all variables to `0`. That's fine for numeric variables, but variable of other types should be initialized to a value that makes sense, e.g.: `false` for a boolean, `""` for a string, `[]` for a list, `no-turtles` for an agentset, `nobody` for an agent reference, etc. Even if it doesn't make a difference when your model runs, it could make one for somebody who is trying to analyse your model from the Command Center or from BehaviorSpace. For example, in the Flocking models, an expression like `mean [ count flockmates ] of turtles` would fail right after `setup` if `flockmates` was not initialized to `no-turtles`.
+
+## When appropriate, prefer `set-default-shape` to `set shape`
+
+The nice thing about `set-default-shape` is that if you create turtles from, e.g., the command center, they automatically get the right shape.
