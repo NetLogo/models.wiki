@@ -1,3 +1,16 @@
+# Changes since previous release
+
+Revised Sample Models:
+- Blood Sugar Regulation: minor info tab updates.
+- Rebellion: minor color scheme adjustments for accessibility.
+- Rock Paper Scissors: moved to the top-level of the `Biology` folder.
+
+Revised HubNet Models:
+- Disease Doctors HubNet: shape for doctors updated for accessibility.
+
+Revised Code Example:
+- LS Parent Example: renamed `setup-models` button.
+
 # 5.3.1
 
 NetLogo 5.3.1 includes a significant number of revised and improved models.
