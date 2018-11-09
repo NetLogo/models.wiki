@@ -87,4 +87,4 @@ The tests we are interested in here are defined in https://github.com/NetLogo/mo
 If `"Model file should be identical to output of Notarizer"` fails, there are two possibilities:
 
 - The model is wrong. Just re-notarize it. (See [above](#the-notarizer).)
-- The Notarizer is wrong. [Ask](https://github.com/NetLogo/models/issues/new) Nicolas to fix it.
+- The Notarizer is wrong. [Ask](https://github.com/NetLogo/models/issues/new) Connor to fix it.
