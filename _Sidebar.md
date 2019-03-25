@@ -1,7 +1,11 @@
 [Home](https://github.com/NetLogo/models/wiki)
 
 [Style Guide](https://github.com/NetLogo/models/wiki/Style-Guide)
- * [[Intro]]
  * [[The INTERFACE Tab]]
  * [[The INFO Tab]]
  * [[The CODE Tab]]
+
+[Models Library Editing](https://github.com/NetLogo/models/wiki/Models-Library-Editing)
+ * [[Notarizing Models]]
+ * [[Models Cross Referencing]]
+ * [[Release Notes]]
