@@ -1,6 +1,4 @@
-# The INTERFACE tab
-
-## Layout
+# Layout
 
 Vertically, settings that only affect SETUP should come first, followed by SETUP and GO, followed by settings that are OK to change while the model is running. The idea is to put the controls in the same order the user will use them.
 
@@ -12,7 +10,7 @@ NetLogo includes a "snap to grid" feature, under the Edit menu. Use this when cr
 
 Keep in mind, however, that ["snap to grid" doesn't work when zoomed in](https://github.com/NetLogo/NetLogo/issues/296), so you may want to press <kbd>Ctrl</kbd><kbd>0</kbd> before moving widgets around.
 
-## Ticks
+# Ticks
 
 If the model predates NetLogo 4.0, it may use a global variable instead of the built-in tick counter to keep track of time. Use the built-in tick counter instead. If there was a monitor for the variable, you can get rid of it.
 
@@ -39,11 +37,11 @@ If you are considering using continuous updates in order to get animation to hap
 
 If you use tick-based updates, you may need to use the `display` command in some buttons. For example, in the Life model, the "add cells" and "remove cells" buttons use `display` so the user can see the cells they are adding and removing even though the tick counter is not advancing.
 
-## World wrapping
+# World wrapping
 
 Think about whether world wrapping should be on or off (horizontally and/or vertically). Is the phenomenon modelled logically a torus, a box, or a cylinder? Keep in mind that turning wrapping off means that the edges become special cases that may need to be dealt with in the code.
 
-## Position of 2D view
+# Position of 2D view
 
 Put the 2D view on the top right, so it can easily be made larger without covering other widgets. It's best not to put anything to the right or below the view (although for some models with very crowded interfaces sometimes we throw up our hands and do it anyway). If you must, you can put some interface items above the view, but this is unorthodox and shouldn't be done unless you really feel you need to.
 
@@ -57,11 +55,11 @@ If the model doesn't use the view, it's OK to make the view very short by settin
 
 Make the patch size a round number (e.g. 10.0 not 10.7). This can make the 2D view look a little nicer.
 
-## Turtle shapes
+# Turtle shapes
 
 All shapes need names. There's no need to end shape names in "-shape", like "circle-shape"; just say "circle".
 
-## Naming
+# Naming
 
 Name sliders and switches like this: `leopard-spot-count`, and not like `leopardspotcount` or `leopardSpotCount` or `leopard_spot_count`.
 
@@ -75,11 +73,11 @@ Buttons and monitor allow a bit more flexibility in naming, since they have a se
   - Be consistent. Within the same model, either capitalize everything or nothing.
   - Never use ALL CAPS.
 
-## Widget sizing
+# Widget sizing
 
 Don't make widgets just-barely-wide-enough to display the text on them; leave some extra width, to allow for the different fonts on different operating systems. (You don't need to leave extra space between widgets, only inside widgets.) (If you want to really sure the text fits, the VM with the largest font seems to be on Linux, so you may want to test your model on that.)
 
-## Slider units
+# Slider units
 
 Use the "units" slot in sliders if appropriate to indicate what units the slider is in.
 
@@ -91,23 +89,23 @@ Make sure the default slider settings are sensible (and match what is described 
 
 Many models have setup procedures that take values from several sliders. In the past, modelers have written procedures that cause run-time errors for certain combinations of the slider values. The modelers missed these combinations, because there were so many possible combinations. If you are concerned that your model could have such a problem, one way to go about it is to run the model through BehaviorSpace, making sure that all the slider combinations are covered.
 
-## Monitors
+# Monitors
 
 Set the number of decimal places in monitors appropriately. (The default is 3, but in many cases 1 or 2 would be more appropriate.)
 
-## Action keys
+# Action keys
 
 Refrain from assigning such action keys to buttons unless the model will significantly benefit. Most of the time action keys are visual clutter.
 
 Games, HubNet clients, and solo versions of HubNet activities are all good examples of where action keys are important.
 
-## Plotting
+# Plotting
 
 In general, you should not use plotting code inside the CODE tab. Instead, refer to the "5.0 Plotting" Style Guide and use the Plot Editor to manipulate your plots: http://ccl.northwestern.edu/netlogo/5.0/docs/interface.html#plots 
 
 In addition, plots should have readable titles (main and axes) and should generally include units. Try not to display _too much_ information in a single plot. Remember, you can always add an additional plot.
 
-## Color blindness awareness
+# Color blindness awareness
 
 According to [Wikipedia](https://en.wikipedia.org/wiki/Color_blindness#Background):
 
