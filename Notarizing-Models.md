@@ -60,7 +60,7 @@ Some models are automatically handled specially, depending on their name or the 
 - `Alternative Visualization` models;
 - `Code Examples` (unless it has the `specialCE` keyword);
 - `HubNet Activities`;
--  `Curricular models` (Most models in "Curricular models" are copied at release time from other directories.  These copyrights only affect the models that are directly committed to "Curricular models".)
+-  `Curricular Models` (Most models in "Curricular models" are copied at release time from other directories.  These copyrights only affect the models that are directly committed to "Curricular models".)
 
 # The Notarizer
 
@@ -87,4 +87,4 @@ The tests we are interested in here are defined in https://github.com/NetLogo/mo
 If `"Model file should be identical to output of Notarizer"` fails, there are two possibilities:
 
 - The model is wrong. Just re-notarize it. (See [above](#the-notarizer).)
-- The Notarizer is wrong. [Ask](https://github.com/NetLogo/models/issues/new) Connor to fix it.
+- The Notarizer is wrong. [Ask](https://github.com/NetLogo/models/issues/new) the current Czar to fix it.
