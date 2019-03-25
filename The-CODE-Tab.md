@@ -1,7 +1,3 @@
-***
-
-(Please also see the separate [[Style Guide]].)
-
 NetLogo code has multiple purposes. The code must be "efficient" and functional, but it should also be readable to someone who wants to know what the exact rules of the model are. 
 
 The Models Library lives by a slightly stricter Code (pun intended) in that each model should also be a good code example since users use our models both to learn how to program and as templates for their own new models. Ideally, all of the code in every model in the Models Library should be technically, stylistically, and visually exemplary, because looking at our models is one of the main ways that NetLogo users learn how to code and learn what good code looks like.
@@ -52,7 +48,6 @@ The idea is that for readability, we should only use a few of the most common ab
 
 Again, it's probably best to NOT abbreviate UNLESS, that abbreviation is very standard in the field which you are modeling (e.g. "carbon dioxide" -> "CO2"). Even then, you should make sure to preface and explain that abbreviation in the INFO tab.
 
-
 # Coding Style
 
 ## Be turtle-centric!
@@ -60,6 +55,33 @@ Again, it's probably best to NOT abbreviate UNLESS, that abbreviation is very st
 For example,rewrite `set heading heading + 10` as `right 10`.
 
 But also use your judgement. For example, `set heading random 360` is better than `right random 360`, since it is obvious that the resulting angle is not affected by the turtle's current heading.
+
+# Stopping the go button
+
+Does the model have a natural stopping point, for example, when all the turtles are dead? If so, the "go" button should "unpress" itself if the model reaches that point, using the `stop` command.
+
+If the "go" button uses `stop` to stop itself, the stopping check should be at the top of the `go` procedure, not the bottom.
+
+This is wrong:
+```
+to go
+  ask turtles [ ... ]
+  if not any? turtles [ stop ]
+end
+```
+Do this instead:
+```
+to go
+  if not any? turtles [ stop ]
+  ask turtles [ ... ]
+end
+```
+
+That way even if the user tries to press "go" again, nothing will happen. They shouldn't be able to force the model to step forward by repeatedly pressing "go" (especially since in some models that might cause bad behavior, such as a runtime error).
+
+BehaviorSpace also expects this "stop check" to be at the top of the `go` procedure to be if you want to still have the final state of the model included in the results.
+
+Not all models have natural stopping conditions (such as all the turtles being dead) — many models just run forever and therefore have no need for added code like this.
 
 ## Avoid globals!
 
@@ -158,6 +180,20 @@ As [former NetLogo developer Seth says](https://github.com/NetLogo/models/pull/1
 
 There are rare cases where hiding updates is either desired or necessary. But in general, you shouldn't be hiding things from the user.
 
+## Communicating with the user
+
+If the model needs to tell the user that something has gone wrong, use `user-message`. If you use show or print, the user might not see it because they might have hidden the command center.
+
+If the model wants to print messages from time to time as it runs, it should use `output-print` (and/or the other `output-` commands). Add an Output area to the interface for the output to show up in. Doing so has several advantages:
+
+* The output will be visible even if the user has hidden the command center.
+
+* You can give the output a fairly narrow area of the screen if you want, whereas the command center is always the full width of the window.
+
+### Avoid HTML in `user-message` dialogs
+
+It may look good on your own computer, but there is a very high chance that it will *not* look good on someone else's computer and that the HTML codes will leak out in the message text. This is because NetLogo splits your message in multiple `JLabel` objects (https://github.com/NetLogo/NetLogo/blob/5.x/src/main/org/nlogo/swing/UserDialog.java) and that each `JLabel` must have complete, HTML code independent from the other ones. Even if you achieve this on your machine, you have no guarantee that the split will be the same on another machine. It varies from OS to OS (in rare cases, it can also vary with the user's JVM font settings).
+
 # Formatting
 
 The code should be as easy to read as possible. Look at models in the Library to see what easy to read code looks like. There is no "uniform style" (and hence no linter) for spaces, bracket usage, line breaks, etc.. That being said, it is important to pick a style and to apply it *consistently*.
@@ -255,3 +291,11 @@ If it's an observer procedure, it's not necessary to say so explicitly:
 ## Other general commenting rules
 
 Don't leave commented-out code lying around. It's not doing anyone any good.
+
+# HubNet Setup
+
+`hubnet-reset` should only be called in `startup` not in `setup`. `setup` should not destroy any information needed to communicate with clients. If the teacher needs to kick out all the client s/he can use the RESET-INTERFACE button in the Control Center which you may want to point out in the info tab.
+
+# BehaviorSpace
+
+Remember to verify any included BehaviorSpace experiments. If you change the names of *anything*, old experiments might not run anymore.
