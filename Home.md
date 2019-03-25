@@ -1,1 +1,9 @@
-Welcome to the models wiki!
+Welcome to the NetLogo Models Library wiki!
+
+There are two main resources available here:
+1. The NetLogo [[Style Guide]]
+1. Resources for [[Models Library Editing]]
+
+The first resource is meant for public use and is considered _the official style guide_ for NetLogo models. This guide, while not completely exhaustive, is what we enforce when adding a model to the NetLogo Models Library. Please feel free to use this as a guide for styling your own models!
+
+The second resource is mostly meant for those who develop and maintain the `NetLogo/models` repo, aka, the NetLogo Models Library. It contains helpful details on how to checkout and edit Models Library submissions, how to use our automated tests, how to maintain proper citations inside models, how the Models Library is automatically built from `NetLogo/models` inside the `NetLogo/NetLogo` project, and more. If you want a behind-the-scenes look at the library, check it out!
