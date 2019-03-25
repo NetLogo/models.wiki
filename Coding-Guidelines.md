@@ -88,11 +88,9 @@ But this has two problems:
 
 Don't hesitate to use reporters instead of globals to simulate constants:
 
-    ```
     to-report tau
       report pi * 2
     end
-    ```
 
 This ensures that the value of `tau` will _always_ be the same. And don't worry about the use of a reporter making your code slower until it becomes a demonstrable problem (which will probably never happen).
 
@@ -100,17 +98,13 @@ This ensures that the value of `tau` will _always_ be the same. And don't worry 
 
 It's not uncommon to see code like:
 
-    ```
     ifelse any? out-link-neighbors
       [ set has-neighbors? true ]
       [ set has-neighbors? false ]
-    ```
 
 This can be replaced by:
 
-    ```
     set has-neighbors? any? out-link-neighbors
-    ```
 
 ## Avoid `= true` or `= false`
 
@@ -196,15 +190,13 @@ That's 85 characters long.
 
 Code like:
 
-```set fly? false set run? false if breed = frogs [ set jump? true ]```
+    set fly? false set run? false if breed = frogs [ set jump? true ]
 
 reads much better as:
 
-    ```
     set fly? false
     set run? false
     if breed = frogs [ set jump? true ]
-    ```
 
 ## Use one blank line between procedures
 
@@ -228,13 +220,13 @@ Use `0.2` instead of `.2`. The leading dot, by itself, is just too easy to miss.
 
 E.g.:
 
-    ```print [ size ] of turtles```
+    print [ size ] of turtles
 
 ## Don't put spaces inside parentheses
 
 E.g.:
 
-    ```print (size + 2) * 3```
+    print (size + 2) * 3
 
 # Comments
 
@@ -250,19 +242,15 @@ Every global variable and every turtle or patch variable should have a short com
 
 Any turtle or patch procedure should be commented as follows:
 
-```
-to move ; turtle procedure
-  forward 1
-end
-```
+    to move ; turtle procedure
+      forward 1
+    end
 
 If it's an observer procedure, it's not necessary to say so explicitly:
 
-```
-to go
-  ask turtles [ move ]
-end
-```
+    to go
+      ask turtles [ move ]
+    end
 
 ## Other general commenting rules
 
