@@ -1,3 +1,9 @@
+Nearly every major programming language has its own style guide: a set of conventions about how one should write code. The more consistent the style, the more readable a project tends to be. 
+
+NetLogo model development is no exception to this rule. The NetLogo style guide is meant to serve as a reference document for NetLogo developers and model makers to showcase our chosen model-authoring style. While community members shouldn't perceive the document as completely immutable, we do use the guide as the definitive way of authoring and reviewing models featured in the [NetLogo Models Library](github.com/NetLogo/models).
+
+The guide addresses all aspects of a model including details on file naming, the [INTERFACE tab](The INTERFACE Tab), the [INFO tab](The INFO Tab), and the [CODE tab](The CODE Tab).
+
 # File Naming Guidelines
 
 ## Capitalization & spacing
