@@ -15,60 +15,6 @@ sbt -Dorg.nlogo.onLocal=true
 sbt -Dorg.nlogo.onLocal=true -Dorg.nlogo.is3d=true
 ```
 
-# Generating Stats about the Models Library
-
-```sbt runMain org.nlogo.Stats```
-
-This generates a [histogram of prim usage](https://github.com/NetLogo/models/blob/master/test/stats/usage_of_primitives.svg) across all Sample Models. We try to update the copy of this png in the repo on each major Models Library release.
-
-![](https://github.com/NetLogo/models/blob/master/test/stats/usage_of_primitives.svg)
-
-You can also generate a "text" histogram of model lengths by running [this Scala script](https://github.com/NetLogo/models/blob/master/bin/ModelLengths.scala):
-
-```scala -nc bin/ModelLengths.scala```
-
-This has to be manually updated, but here's the histogram as of `e35ce19`:
-
-```
-850-874 = * (1)
-825-849 =  (0)
-800-824 = * (1)
-775-799 = ** (2)
-750-774 =  (0)
-725-749 =  (0)
-700-724 =  (0)
-675-699 = * (1)
-650-674 =  (0)
-625-649 = ** (2)
-600-624 =  (0)
-575-599 = * (1)
-550-574 = * (1)
-525-549 = ***** (5)
-500-524 = * (1)
-475-499 = ** (2)
-450-474 =  (0)
-425-449 = ** (2)
-400-424 = ***** (5)
-375-399 = **** (4)
-350-374 = ****** (6)
-325-349 = ********* (9)
-300-324 = ***** (5)
-275-299 = ******** (8)
-250-274 = **************** (16)
-225-249 = ******************** (20)
-200-224 = **************** (16)
-175-199 = ************************* (25)
-150-174 = ********************* (21)
-125-149 = ****************************** (30)
-100-124 = ***************************************** (41)
- 75- 99 = ******************************************************************** (68)
- 50- 74 = *************************************************************************************************** (99)
- 25- 49 = ************************************************************************************************************************************** (134)
-  0- 24 = ********************************************************************************** (82)
-
-```
-
-
 # Code examples
 
 When making a code example, here are some guidelines to follow:
