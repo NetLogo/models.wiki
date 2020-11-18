@@ -77,6 +77,23 @@ As of [e35ce19](https://github.com/NetLogo/models/commit/e35ce1915315434a06f68e6
 
 This is a total of 19 testing suites (only 17 of which are run by default).
 
+# Running the automated test suite
+
+We'll add more details on how to set up `sbt` at a later date.
+
+### Run NetLogo models
+```sbt test```
+### Run NetLogo 3D models
+```sbt -Dorg.nlogo.is3d=true```
+
+## Run All tests (only Locally)
+As of [f9ab7c5](https://github.com/NetLogo/models/commit/f9ab7c566ac242f965f2f5a39fc7ed8bd9fa1261), this is accomplished similarly to how we run 3D models tests:
+
+```
+sbt -Dorg.nlogo.onLocal=true
+sbt -Dorg.nlogo.onLocal=true -Dorg.nlogo.is3d=true
+```
+
 ## Build Server
 
 When you publish a branch on the NetLogo/models repo, that will also automatically trigger a build on our [build server, Jenkins](https://netlogobuild.northwestern.edu).
