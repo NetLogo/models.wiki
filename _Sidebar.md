@@ -11,5 +11,6 @@
  * [[Models Cross Referencing]]
  * [[Changes Since Previous Release]]
  * [[Models Library Statistics]]
+ * [[Reviewing a Model for the Library]]
  * [[What is a Code Example?]]
  * [[Plotting Policies]]
