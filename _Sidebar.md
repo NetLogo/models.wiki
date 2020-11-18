@@ -5,7 +5,7 @@
  * [[The INFO Tab]]
  * [[The CODE Tab]]
 
-[Models Library Editing](https://github.com/NetLogo/models/wiki/Models-Library-Editing)
+Models Library Editing
  * [[Changes Since Previous Release]]
  * [[Models Cross Referencing]]
  * [[Automated Tests]]
