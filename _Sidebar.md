@@ -6,9 +6,9 @@
  * [[The CODE Tab]]
 
 [Models Library Editing](https://github.com/NetLogo/models/wiki/Models-Library-Editing)
+ * [[Changes Since Previous Release]]
+ * [[Models Cross Referencing]]
  * [[Automated Tests]]
  * [[Copyright and Citation Info]]
- * [[Models Cross Referencing]]
- * [[Changes Since Previous Release]]
  * [[Models Library Statistics]]
  * [[Reviewing a Model for the Library]]
