@@ -6,7 +6,7 @@
  * [[The CODE Tab]]
 
 [Models Library Editing](https://github.com/NetLogo/models/wiki/Models-Library-Editing)
- * [[Notarizing Models]]
+ * [[Copyright and Citation Info]]
  * [[Models Cross Referencing]]
  * [[Release Notes]]
  * [[Models Library Statistics]]
