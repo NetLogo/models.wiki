@@ -8,5 +8,5 @@
 [Models Library Editing](https://github.com/NetLogo/models/wiki/Models-Library-Editing)
  * [[Copyright and Citation Info]]
  * [[Models Cross Referencing]]
- * [[Release Notes]]
+ * [[Changes Since Previous Release]]
  * [[Models Library Statistics]]
