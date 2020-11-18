@@ -21,8 +21,8 @@ As of [e35ce19](https://github.com/NetLogo/models/commit/e35ce1915315434a06f68e6
   - .gitignore should not have duplicates
   - .gitignore should not contain preview entries for non-existing models
 6. ButtonTests:
-  - Buttons should be disabled until ticks start if they trigger a runtime error *** FAILED ***
-  - If any button is disabled until ticks start, ensure at least one enabled button that resets ticks *** FAILED ***
+  - Buttons should be disabled until ticks start if they trigger a runtime error
+  - If any button is disabled until ticks start, ensure at least one enabled button that resets ticks
 7. BehaviorSpaceTests:
   - BehaviorSpace experiment names should not start with "experiment"
 8. NameTests:
@@ -40,8 +40,8 @@ As of [e35ce19](https://github.com/NetLogo/models/commit/e35ce1915315434a06f68e6
   - Info tabs should not have repeated sections
   - Bullet list using dashes should have space after dash
   - Info tabs should not contain reviewer comments (e.g. `{{{` or `}}}`)
-  - Info tabs should not contain HTML tags (other than <sup> and <sub>)
-  - Code blocks should only include NetLogo code *** FAILED ***
+  - Info tabs should not contain HTML tags (other than `<sup>` and `<sub>`)
+  - Code blocks should only include NetLogo code
 11. UpdateModeTests:
   - Models should use tick-based updates unless otherwise specified
 12. LegalInformationTests:
@@ -55,7 +55,7 @@ As of [e35ce19](https://github.com/NetLogo/models/commit/e35ce1915315434a06f68e6
   - all cross-referenced single models exist
   - all cross-referenced directories exist and are directories
 15. ModelCompilationTests:
-  - Compilation output should satisfy various properties *** FAILED ***
+  - Compilation output should satisfy various properties
 16. VersionTests:
   - All models are readable
   - Version should be one of NetLogo 6.1.1
