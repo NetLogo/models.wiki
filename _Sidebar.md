@@ -9,3 +9,4 @@
  * [[Notarizing Models]]
  * [[Models Cross Referencing]]
  * [[Release Notes]]
+ * [[Models Library Statistics]]
