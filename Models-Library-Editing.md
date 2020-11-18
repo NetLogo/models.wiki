@@ -1,3 +1,26 @@
+# Running the automated test suite
+We'll add more details on how to set up `sbt` at a later date.
+
+## Running the same suite of tests that runs on Jenkins (Build Server)
+### Run NetLogo models
+```sbt test```
+### Run NetLogo 3D models
+```sbt -Dorg.nlogo.is3d=true```
+
+## Run All tests (only Locally)
+As of [f9ab7c5](https://github.com/NetLogo/models/commit/f9ab7c566ac242f965f2f5a39fc7ed8bd9fa1261), this is accomplished similarly to how we run 3D models tests:
+
+```
+sbt -Dorg.nlogo.onLocal=true
+sbt -Dorg.nlogo.onLocal=true -Dorg.nlogo.is3d=true
+```
+
+# Generating Stats about the Models Library
+
+```sbt runMain org.nlogo.Stats```
+
+This generates a [histogram of prim usage](https://github.com/NetLogo/models/blob/master/test/stats/usage_of_primitives.svg) across all Sample Models. We try to update the copy of this png in the repo on each major Models Library release.
+
 # Code examples
 
 When making a code example, here are some guidelines to follow:
