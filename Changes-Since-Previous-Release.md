@@ -1,5 +1,3 @@
-# Changes since previous release
-
 ### New Sample Models:
 - Dislocation Motion and Deformation
 - Repressilator 1D
