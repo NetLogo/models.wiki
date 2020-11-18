@@ -1,4 +1,20 @@
-(Note: before https://github.com/NetLogo/models/pull/54, things were very different. This page describes the New Way.)
+# Copyright & citation info
+
+The HOW TO CITE and COPYRIGHT AND LICENSE used to _not_ be included in models stored in the GitHub repository. As of June 2015, they are (see https://github.com/NetLogo/models/pull/67 for details).
+
+Coded information about how to generate these sections is now stored as an HTML comment at the very end of the info tab. E.g.:
+
+    <!-- 2008 NIELS Cite: Sengupta, P. -->
+
+We call this the "legal snippet". You shouldn't have to touch it yourself.
+
+What it means for you:
+
+- If HOW TO CITE and COPYRIGHT AND LICENSE sections are already there, don't touch them. If you make any accidental changes, an automated test will complain when your model is pushed back to the repo. (No big deal. We'll just roll back the changes.)
+
+- If it _needs_ to be changed, tell the current Models Czar about it. We'll take care of modifying the legal snippet and/or the generation script.
+
+- If it's a new model, don't put anything there. We'll take care of it.
 
 There are five pieces of information that are automatically generated and checked for library models. One is:
 
@@ -20,6 +36,8 @@ Here are the main things about which you need to know:
 - Once the information is generated, [automated tests](#the-automated-tests) check that it is not accidentally modified.
 
 # The legal snippet
+
+(Note: before https://github.com/NetLogo/models/pull/54, things were very different. This page describes the New Way.)
 
 The legal snippet tells the Notarizer and the automated test what copyright and citation information should look like. The legal snippet should be the very last line of the info tab. It should be contained in an HTML comment tag and look something like this:
 
@@ -49,6 +67,14 @@ The content of the legal snippet is as follows:
 - `Stroup`: copyright & cite info both include Walter
 - `Wilensky`: created at MIT, Wilensky ref
 - `3D`: 3D models that were directly converted from existing 2D models. They should already have the same name as the 2D model with 3D attached to the end.
+- `ConChem`: citation for the Connected Chemistry curriculum
+- `PNoM`: citation for the Particulate Nature of Matter curriculum
+- `MTG`: citation for the Mind the Gap curriculum
+- `GenEvo`: citation for the Mind the Gap curriculum
+- `CTSTEM`: citation and acknowledgements for any CT-STEM curricular model.
+- `MAM****`: acknowledgements for any models made in the Multi-agent Based Modeling course at NU (`****` represents the year)
+- `CC0`: Public domain license.
+- `BYSA`: Creative Commons license.
 
 ## Special cases
 
@@ -59,8 +85,8 @@ Some models are automatically handled specially, depending on their name or the 
 - `IABM Textbook` models;
 - `Alternative Visualization` models;
 - `Code Examples` (unless it has the `specialCE` keyword);
-- `HubNet Activities`;
--  `Curricular Models` (Most models in "Curricular models" are copied at release time from other directories.  These copyrights only affect the models that are directly committed to "Curricular models".)
+- `HubNet Activities` (these automatically get the HubNet citation added);
+- `Curricular Models` (Most models in "Curricular models" are copied at release time from other directories.  These copyrights only affect the models that are directly committed to "Curricular models".)
 
 # The Notarizer
 
