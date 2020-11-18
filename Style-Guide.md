@@ -4,11 +4,6 @@ NetLogo model development is no exception to this rule. The NetLogo style guide 
 
 The guide addresses all aspects of a model including details on file naming, the [INTERFACE tab](https://github.com/NetLogo/models/wiki/The-INTERFACE-Tab), the [INFO tab](https://github.com/NetLogo/models/wiki/The-INFO-Tab), and the [CODE tab](https://github.com/NetLogo/models/wiki/The-CODE-Tab).
 
-For the Models Library, we use an even stricter holistic standard:
-- The CODE should be readable (e.g. well structured and well written) and close-to-understandable by a person who is becoming familiar with NetLogo. 
-- The INFO tab should succinctly and accurately describe the phenomenon being modeled. A reader who does not have any background in the subject should be able to at least garner some understanding of what is going on. 
-- The INTERFACE should be intuitive and it should be possible to use the model (at least tinker with it) without having to refer to the Info tab immediately.
-
 # File Naming Guidelines
 
 ## Capitalization & spacing
