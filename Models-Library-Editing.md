@@ -21,6 +21,10 @@ sbt -Dorg.nlogo.onLocal=true -Dorg.nlogo.is3d=true
 
 This generates a [histogram of prim usage](https://github.com/NetLogo/models/blob/master/test/stats/usage_of_primitives.svg) across all Sample Models. We try to update the copy of this png in the repo on each major Models Library release.
 
+You can also generate a "text" histogram of model lengths by running [this Scala script](https://github.com/NetLogo/models/blob/master/bin/ModelLengths.scala):
+
+```scala -nc bin/ModelLengths.scala```
+
 # Code examples
 
 When making a code example, here are some guidelines to follow:
