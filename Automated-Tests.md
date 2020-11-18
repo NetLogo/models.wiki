@@ -3,11 +3,11 @@ Our automated testing suite uses `sbt` and the Scala Test FunSuite, just like th
 As of [e35ce19](https://github.com/NetLogo/models/commit/e35ce1915315434a06f68e6c3aac41647155da3c), the below testing suites are utilized:
 
 1. NLWTests
-  - All primitives are supported by NLW (only run if `org.nlogo.onLocal` is set due to false positives)
+  - All primitives are supported by NLW **(only run if `org.nlogo.onLocal` is set due to false positives)**
 2. SpellCheckTests
   - Models must not contain typos
 3. InfoTabUrlTests
-  - URLs used in info tabs should be valid (only run if `org.nlogo.onLocal` is set due to false positives)
+  - URLs used in info tabs should be valid **(only run if `org.nlogo.onLocal` is set due to false positives)**
 4. PreviewImagesTests
   - Models should have manual previews only if needed or permitted
   - Models should have committed preview iif they're 3d or require manual preview
