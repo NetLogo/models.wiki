@@ -1,6 +1,6 @@
 Our automated testing suite uses `sbt` and the Scala Test FunSuite, just like the NetLogo/NetLogo project. These tests ensure each Models Library model is following our style guide, correctly compiles in the newest version of NetLogo, and more.
 
-As of [e35ce19](https://github.com/NetLogo/models/commit/e35ce1915315434a06f68e6c3aac41647155da3c), the below testing suites are utilized:
+As of [e35ce19](https://github.com/NetLogo/models/commit/e35ce1915315434a06f68e6c3aac41647155da3c), the below testing suites are run:
 
 1. NLWTests
   - All primitives are supported by NLW **(only run if `org.nlogo.onLocal` is set due to false positives)**
