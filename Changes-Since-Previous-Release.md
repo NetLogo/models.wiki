@@ -32,16 +32,28 @@
 - Small Worlds: The INTERFACE tab has been overhauled to make the model easier to use. The INFO tab has been rewritten to be more clear and concise. The CODE tab has been restyled and now uses curved link shapes for neighbors' neighbor links.
 - Team Assembly: Minor updates to INFO tab.
 - Tumor: Additional credits and references added.
+- Wealth Distribution: Got rid of one line of CODE that didn't do anything.
 
 ### Alternative Visualization Updates:
 - Heat Diffusion - Alternative Visualization: Minor INFO tab updates.
 
 ### Curricular Model Updates:
+- BEAGLE Evolution
+  - Altruism: Minor INFO tab updates.
+  - Cooperation: Minor INFO tab updates.
+  - Divide the Cake: Promoted from Unverified.
+  - Guppy Spots HubNet: Promoted from Unverified.
 - Chemical Equilibrium: Fix plot and monitor bug that incorrectly counted pink molecules.
+- EACH (now appears as a sub-directory of the `BEAGLE Evolution` directory)
+
+Note, the above BEAGLE models have now been physically moved into the `Curricular Models/BEAGLE Evolution/` folder. In the Models Library browser, they will appear cross-referenced in the usual places.
 
 ### Code Examples Updates:
 - `view2.5d` Extension - 2.5d Patch View Example: Fixed issue with perspective not being updated on `setup`.
 - `gogo` Extension - GoGoMonitor: Minor INFO tab updates.
+
+### HubNet Activities Updates:
+All HubNet models now include a citation for the HubNet software and their web links have been updated. This resulted in a change to 37 models in total.
 
 ### IABM Model Updates:
 - Arduino Example: Minor INFO tab updates.
