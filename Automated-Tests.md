@@ -79,7 +79,9 @@ This is a total of 19 testing suites (only 17 of which are run by default).
 
 # Running the automated test suite
 
-We'll add more details on how to set up `sbt` at a later date.
+Note, you'll need a working version of Java 8 (JDK 1.8) to run these tests successfully. If you're on a Mac and have `homebrew` installed, just run `brew install sbt` to get SBT up and running. You may need to manually add Java to your path. For instance, you might need to set `$JAVA_HOME` to something like `/Library/Java/JavaVirtualMachines/jdk1.8.0_261.jdk/Contents/Home`.
+
+Theoretically, these should work with OpenJDK (which you could grab by `brew install opendjk@8` but that is undocumented at this point. Particularly because I'm not sure how that will work with JavaFX.
 
 ### Run NetLogo models
 ```sbt test```
