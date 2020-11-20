@@ -1,5 +1,7 @@
 Our automated testing suite uses `sbt` and the Scala Test FunSuite, just like the NetLogo/NetLogo project. These tests ensure each Models Library model is following our style guide, correctly compiles in the newest version of NetLogo, and more.
 
+If you want to update the version of NetLogo that the models are run against, you can change the BinTray dependency (go there and find the latest posted version of [netlogo/NetLogo-JVM/netlogo](https://bintray.com/netlogo/NetLogo-JVM/netlogo)) [here](https://github.com/NetLogo/models/blob/fbb41052b603459f5973c1d548cf15216b2c8f0a/build.sbt#L1).
+
 As of [e35ce19](https://github.com/NetLogo/models/commit/e35ce1915315434a06f68e6c3aac41647155da3c), the below testing suites are run:
 
 1. NLWTests
