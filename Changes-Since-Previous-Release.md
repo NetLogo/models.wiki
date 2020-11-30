@@ -7,6 +7,7 @@
 - CT-STEM (for more information, visit ct-stem.northwestern.edu):
   - Free Fall
   - Habitat Preference Behavior
+  - Hardy Weinberg Equilibrium
   - Kidney Absorption
   - Mendelian Inheritance
   - Natural Selection - Camouflage
