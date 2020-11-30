@@ -35,6 +35,15 @@
 - Tumor: Additional credits and references added.
 - Wealth Distribution: Got rid of one line of CODE that didn't do anything.
 
+Our `Chemistry & Physics` folder now contains enough examples that can be classified as "Materials Science" that they deserve their own folder. This means a number of models have been physically moved into this new sub-folder of Chemistry and Physics:
+- Solid Diffusion
+- Polymer Dynamics
+- Lennard-Jones
+- Dislocation Motion and Deformation
+- Crystallization Models
+
+Also in this folder are the MaterialSim models. They have been physically moved to the Curricular Models folder, but will be cross-referenced in `Chemistry & Physics/Materials Science`.
+
 ### Alternative Visualization Updates:
 - Heat Diffusion - Alternative Visualization: Minor INFO tab updates.
 
