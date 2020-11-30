@@ -11,6 +11,7 @@
   - Mendelian Inheritance
   - Natural Selection - Camouflage
   - Pendulum
+  - 1D Motion Maps
 
 ### New Code Examples:
 - Extension Examples
