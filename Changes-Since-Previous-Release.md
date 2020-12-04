@@ -4,7 +4,7 @@
 - Sex Ratio Equilibrium
 
 ### New Curricular Models:
-- CT-STEM (for more information, visit ct-stem.northwestern.edu):
+- CT-STEM (for more information, visit [ct-stem.northwestern.edu](http://ct-stem.northwestern.edu):
   - Free Fall
   - Habitat Preference Behavior
   - Hardy Weinberg Equilibrium
