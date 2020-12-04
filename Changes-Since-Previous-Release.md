@@ -52,8 +52,8 @@ Also in this folder are the MaterialSim models. They have been physically moved 
 - BEAGLE Evolution
   - Altruism: Minor INFO tab updates.
   - Cooperation: Minor INFO tab updates.
-  - Divide the Cake: Promoted from Unverified.
-  - Guppy Spots HubNet: Promoted from Unverified.
+  - Divide the Cake: Promoted from Unverified after updates to CODE and INFO.
+  - Guppy Spots HubNet: Promoted from Unverified after updates to CODE and INFO.
 - Chemical Equilibrium: Fix plot and monitor bug that incorrectly counted pink molecules.
 - EACH (now appears as a sub-directory of the `BEAGLE Evolution` directory)
 
