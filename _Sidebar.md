@@ -7,8 +7,9 @@
 
 Models Library Editing
  * [[Changes Since Previous Release]]
- * [[Models Cross Referencing]]
- * [[Automated Tests]]
- * [[Copyright and Citation Info]]
- * [[Models Library Statistics]]
  * [[Reviewing a Model for the Library]]
+ * [[Automated Tests]]
+ * [[Resaving Models in the Newest Release]]
+ * [[Copyright and Citation Info]]
+ * [[Models Cross Referencing]]
+ * [[Models Library Statistics]]
