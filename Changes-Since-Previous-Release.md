@@ -1,4 +1,7 @@
-No changes since the release of NetLogo 6.2.0 on December 23, 2020.
+Changes since the release of NetLogo 6.2.0 on December 23, 2020
+
+# Sample Models
+- Planarity: Updated for NLW full compatibility
 
 # Complete Release Notes
 For complete release notes on the Library, [please visit the NetLogo release notes page.](http://ccl.northwestern.edu/netlogo/docs/versions.html)
