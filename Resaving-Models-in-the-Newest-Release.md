@@ -1,3 +1,30 @@
+Note: if you'd like to use the Models Resaver, you need to be working on the `models` module of the larger NetLogo/NetLogo repo. To do that, follow the below:
+
+```bash
+$ git clone -b hexy https://github.com/NetLogo/NetLogo.git NetLogo
+$ cd NetLogo
+```
+
+This will put the NetLogo code in the `NetLogo` directory. In the steps that follow, you will have to run some commands from the `nl` directory and other commands from the `models` directory under it. To make clear which location you have to run them from, we will try to prefix commands with either a `nl$` or a `nl/models$` prompt.
+
+Don't forget the `-b hexy` part of the `git clone` command. This will tell git to get the `hexy` branch
+
+At this point, your `models` directory will be created, but empty. To download the content from the models repo, do:
+
+```text
+nl$ git submodule update --init
+```
+
+This will initialize and update all the NetLogo submodules, including the models library but also the bundled extensions, Behviorsearch, and the Mathematica-Link.
+
+At this point, you should try to build NetLogo:
+
+```text
+nl$ ./sbt all
+```
+
+Hopefully, all will go well. If it doesn't, talk visit the [Building NetLogo wiki page](https://github.com/NetLogo/NetLogo/wiki/Building).
+
 ## Resave models in the library with the latest NetLogo version
 
 This step requires that the NetLogo version you just cloned be identified as the version we are about to release, not as the previous one. You can check that by running NetLogo (nl$ ./sbt run) and looking at the **About** item in the **Help** menu or by running:
