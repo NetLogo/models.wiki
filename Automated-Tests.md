@@ -88,8 +88,8 @@ As of writing this guide, the Models Library tests do support the Liberica Open 
 - `git clone https://github.com/NetLogo/models.git` - grab the latest copy of the models library from GitHub
 - `brew install sbt` - install `sbt`
 - `brew tap bell-sw/liberica` - tell `brew` to track the Liberica releases
-- `brew cask install liberica-jdk8-full` - Installs the JDK8 including JavaFX libs from Liberica (`u275`)
-- `export JAVA_HOME=/Library/Java/JavaVirtualMachines/liberica-jdk-8-full.jdk/Contents/Home` (set the desired Java version for `sbt`)
+- `brew install --cask liberica-jdk8-full` - Installs the JDK8 including JavaFX libs from Liberica (`u275`)
+- `export JAVA_HOME=/Library/Java/JavaVirtualMachines/liberica-jdk-8-full.jdk/Contents/Home` (set the desired Java version for `sbt`) (Note: you can also make this a thing in your zsh/bash profile by doing something along the lines of `echo 'export JAVA_HOME=/Library/Java/JavaVirtualMachines/liberica-jdk-8-full.jdk/Contents/Home' >> ~/.zshrc`
 - `cd models` - change the working directory to the library's main folder
 - `sbt` - start the build tool
 
