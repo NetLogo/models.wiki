@@ -16,24 +16,18 @@ As of [e35ce19](https://github.com/NetLogo/models/commit/e35ce1915315434a06f68e6
   - Images should be in `.gitignore` iif they don't need manual previews
   - .gitignore should not have duplicates
   - .gitignore should not contain preview entries for non-existing models
-5. PreviewImagesTests:
-  - Models should have manual previews only if needed or permitted
-  - Models should have committed preview iif they're 3d or require manual preview
-  - Images should be in `.gitignore` iif they don't need manual previews
-  - .gitignore should not have duplicates
-  - .gitignore should not contain preview entries for non-existing models
-6. ButtonTests:
+5. ButtonTests:
   - Buttons should be disabled until ticks start if they trigger a runtime error
   - If any button is disabled until ticks start, ensure at least one enabled button that resets ticks
-7. BehaviorSpaceTests:
+6. BehaviorSpaceTests:
   - BehaviorSpace experiment names should not start with "experiment"
-8. NameTests:
+7. NameTests:
   - There should be no duplicate model names
-9. BadInterfacesTests:
+8. BadInterfacesTests:
   - Widget sections should have proper lengths
   - Output widgets should have reasonably sized font
   - Textboxes (i.e., notes) should be wide enough
-10. InfoTabsTests:
+9. InfoTabsTests:
   - All models' info tabs should have WHAT IS IT? section
   - Most info tabs should start with WHAT IS IT? section
   - Length of first paragraph of WHAT IS IT should be >= 40 and <= 700
@@ -44,30 +38,30 @@ As of [e35ce19](https://github.com/NetLogo/models/commit/e35ce1915315434a06f68e6
   - Info tabs should not contain reviewer comments (e.g. `{{{` or `}}}`)
   - Info tabs should not contain HTML tags (other than `<sup>` and `<sub>`)
   - Code blocks should only include NetLogo code
-11. UpdateModeTests:
+10. UpdateModeTests:
   - Models should use tick-based updates unless otherwise specified
-12. LegalInformationTests:
+11. LegalInformationTests:
   - The last line of the info tab should be a well-formatted legal snippet inside an HTML comment
   - The notarizer should work properly on all models
   - Model file should be identical to output of Notarizer
-13. ModelFileTests:
+12. ModelFileTests:
   - Models should not use tab characters anywhere
   - Models should not countain trailing whitespace
-14. CrossReferenceTests:
+13. CrossReferenceTests:
   - all cross-referenced single models exist
   - all cross-referenced directories exist and are directories
-15. ModelCompilationTests:
+14. ModelCompilationTests:
   - Compilation output should satisfy various properties
-16. VersionTests:
+15. VersionTests:
   - All models are readable
   - Version should be one of NetLogo 6.1.1
-17. ViewTests:
+16. ViewTests:
   - Models should have integer patch sizes
   - Most models should have a frame rate of 30
   - Saved view size must match size computed from the saved patch size and screen-edge-x/y
-18. MergeConflictTests:
+17. MergeConflictTests:
   - No merge conflicts appear in model files
-19. CodeTests:
+18. CodeTests:
   - Forbidden primitives are not used
   - Plot names should be case insensitive
   - Plot-pen names should be case insensitive
@@ -77,19 +71,25 @@ As of [e35ce19](https://github.com/NetLogo/models/commit/e35ce1915315434a06f68e6
   - Anonymous procedures with zero or one argument should not use brackets
   - Code should not contain reviewer comments (e.g. `{{{` or `}}}`)
 
-This is a total of 19 testing suites (only 17 of which are run by default).
+This is a total of 18 testing suites (only 16 of which are run by default).
 
 # Running the automated test suite
 
-Note, you'll need a working version of Java 8 (JDK 1.8) to run these tests successfully. If you're on a Mac and have `homebrew` installed, just run `brew install sbt` to get SBT up and running. You may need to manually add Java to your path. For instance, you might need to set `$JAVA_HOME` to something like `/Library/Java/JavaVirtualMachines/jdk1.8.0_261.jdk/Contents/Home`.
-
 As of writing this guide, the Models Library tests do support the Liberica Open (full) JDK 8. Note, you must have the full version because of JavaFX dependencies. This means to setup a Models Library development system on a Mac should be fairly straight-forward, particularly if you have [`brew` installed](https://brew.sh).
 
+## On a Mac
+NetLogo uses Java 8 (JDK 1.8), `sbt`, and `aspell` (for spell checking). The easiest way to get things up and running on Mac is to first install [Homebrew](https://brew.sh).
+
+To setup your environment:
+* To install `sbt`: `brew install sbt`
+* To install JDK 1.8, you can use OpenJDK:
+  - `brew tap bell-sw/liberica` - tell `brew` to track the Liberica releases
+  - `brew install --cask liberica-jdk8-full` - Installs the JDK8 including JavaFX libs from Liberica (`u275`)
+  - `export JAVA_HOME=/Library/Java/JavaVirtualMachines/liberica-jdk-8-full.jdk/Contents/Home` (set the desired Java version for `sbt`) (Note: you can also set this in zsh/bash profile by doing something along the lines of `echo 'export JAVA_HOME=/Library/Java/JavaVirtualMachines/liberica-jdk-8-full.jdk/Contents/Home' >> ~/.zshrc`
+* To install `aspell`: `brew install aspell`
+
+To setup the Models Library:
 - `git clone https://github.com/NetLogo/models.git` - grab the latest copy of the models library from GitHub
-- `brew install sbt` - install `sbt`
-- `brew tap bell-sw/liberica` - tell `brew` to track the Liberica releases
-- `brew install --cask liberica-jdk8-full` - Installs the JDK8 including JavaFX libs from Liberica (`u275`)
-- `export JAVA_HOME=/Library/Java/JavaVirtualMachines/liberica-jdk-8-full.jdk/Contents/Home` (set the desired Java version for `sbt`) (Note: you can also make this a thing in your zsh/bash profile by doing something along the lines of `echo 'export JAVA_HOME=/Library/Java/JavaVirtualMachines/liberica-jdk-8-full.jdk/Contents/Home' >> ~/.zshrc`
 - `cd models` - change the working directory to the library's main folder
 - `sbt` - start the build tool
 
