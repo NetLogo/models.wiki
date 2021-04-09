@@ -75,7 +75,7 @@ This is a total of 18 testing suites (only 16 of which are run by default).
 
 # Running the automated test suite
 
-As of writing this guide, the Models Library tests do support the Liberica Open (full) JDK 8. Note, you must have the full version because of JavaFX dependencies. This means to setup a Models Library development system on a Mac should be fairly straight-forward, particularly if you have [`brew` installed](https://brew.sh).
+As of writing this guide, the Models Library tests do support the Liberica Open (full) JDK 8. Note, you must have the full version because of JavaFX dependencies.
 
 ## On a Mac
 NetLogo uses Java 8 (JDK 1.8), `sbt`, and `aspell` (for spell checking). The easiest way to get things up and running on Mac is to first install [Homebrew](https://brew.sh).
