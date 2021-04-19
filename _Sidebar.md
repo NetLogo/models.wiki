@@ -1,6 +1,6 @@
 [Home](https://github.com/NetLogo/models/wiki)
 
-[Style Guide](https://github.com/NetLogo/models/wiki/Style-Guide)
+[[NetLogo Style Guide]]
  * [[The INTERFACE Tab]]
  * [[The INFO Tab]]
  * [[The CODE Tab]]
