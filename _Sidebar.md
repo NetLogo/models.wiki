@@ -13,3 +13,5 @@ Models Library Editing
  * [[Copyright and Citation Info]]
  * [[Models Cross Referencing]]
  * [[Models Library Statistics]]
+ * [[What is a Code Example?]]
+ * [[What is a Curricular Model?]]
