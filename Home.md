@@ -1,7 +1,7 @@
 Welcome to the NetLogo Models Library wiki!
 
 There are two main resources available here:
-1. The NetLogo [[Style Guide]]
+1. The NetLogo [[NetLogo Style Guide]]
 1. Resources for editing the Models Library
 
 The first resource is meant for public use and is considered _the official style guide_ for NetLogo models. This guide, while not completely exhaustive, is what we enforce when adding a model to the NetLogo Models Library. Please feel free to use this as a guide for styling your own models!
