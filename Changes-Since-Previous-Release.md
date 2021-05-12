@@ -3,6 +3,7 @@ Changes since the release of NetLogo 6.2.0 on December 23, 2020
 # Sample Models
 - Crystallization Basic: Fixed issue where world size depended on `height` rather than `width`.
 - Planarity: Updated for NLW full compatibility
+- Small Worlds: Fixed bug with clustering coefficient being undefined for single-link.
 
 # Complete Release Notes
 For complete release notes on the Library, [please visit the NetLogo release notes page.](http://ccl.northwestern.edu/netlogo/docs/versions.html)
