@@ -41,7 +41,7 @@ Here are the main things about which you need to know:
 
 The legal snippet tells the Notarizer and the automated test what copyright and citation information should look like. The legal snippet should be the very last line of the info tab. It should be contained in an HTML comment tag and look something like this:
 
-    <!-- 2008 NIELS Cite: Sengupta, P. -->    
+    <!-- 2008 NIELS Cite: Sengupta, P. -->
 
 Since it is an HTML comment, it will only be shown when the info tab is in "edit" mode.
 
@@ -106,7 +106,7 @@ There are no options to notarize a single model (although you could do it from t
 
 # The automated tests
 
-Any time a commit is pushed to the `models` repo, Travis CI should run the automated tests. Travis sends an email to the committer if tests fail, but you can also see the results at https://travis-ci.org/NetLogo/models.
+Any time a commit is pushed to the `models` repo, GitHub Actions should run the automated tests.  Actions sends an email to the committer if tests fail, but you can also see the results at https://github.com/NetLogo/models/actions.
 
 The tests we are interested in here are defined in https://github.com/NetLogo/models/blob/master/src/test/scala/org/nlogo/models/LegalInformationTests.scala.
 
