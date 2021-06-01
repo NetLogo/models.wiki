@@ -108,8 +108,8 @@ sbt -Dorg.nlogo.onLocal=true
 sbt -Dorg.nlogo.onLocal=true -Dorg.nlogo.is3d=true
 ```
 
-## Build Server
+## Online Test Server
 
-When you publish a branch on the NetLogo/models repo, that will also automatically trigger a build on our [build server, Jenkins](https://netlogobuild.northwestern.edu).
+As of [dede07c](https://github.com/NetLogo/models/commit/dede07cd75e361e347e3f0d5c353d34fbca69f71), we've switched to GitHub Actions for our online builds.
 
-If you need an account, please reach out to the person at the CCL currently in charge of Jenkins.
+When you publish a branch on the NetLogo/models repo, that will also automatically trigger a build on GitHub Actions. While there is a NetLogo [build server, Jenkins](https://netlogobuild.northwestern.edu), the Models Library is no longer hosted there due to it really not being necessary.
