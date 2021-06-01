@@ -5,5 +5,8 @@ Changes since the release of NetLogo 6.2.0 on December 23, 2020
 - Planarity: Updated for NLW full compatibility
 - Small Worlds: Fixed bug with clustering coefficient being undefined for single-link.
 
+# Infrastructure
+- The NetLogo/models repo is now built via GitHub actions rather than a custom build server.
+
 # Complete Release Notes
 For complete release notes on the Library, [please visit the NetLogo release notes page.](http://ccl.northwestern.edu/netlogo/docs/versions.html)
