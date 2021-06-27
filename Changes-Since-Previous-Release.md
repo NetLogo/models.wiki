@@ -2,6 +2,7 @@ Changes since the release of NetLogo 6.2.0 on December 23, 2020
 
 # Sample Models
 - Crystallization Basic: Fixed issue where world size depended on `height` rather than `width`.
+- Kaleidoscope: Promoted from `unverified`. Updated INTERFACE, INFO, and CODE tabs.
 - Planarity: Updated for NLW full compatibility
 - Small Worlds: Fixed bug with clustering coefficient being undefined for single-link.
 
