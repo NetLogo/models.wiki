@@ -8,6 +8,7 @@
 Models Library Editing
  * [[Changes Since Previous Release]]
  * [[Reviewing a Model for the Library]]
+ * [[Template Letter for Requesting a Review of a Model]]
  * [[Automated Tests]]
  * [[Resaving Models in the Newest Release]]
  * [[Copyright and Citation Info]]
