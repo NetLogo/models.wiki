@@ -6,9 +6,9 @@ Changes since the release of NetLogo 6.2.0 on December 23, 2020
 - Taxi Cab
 
 # New Code Examples:
-- `palette`:
-- `palette`:
-- `palette`:
+- `palette`: Color Bubbles
+- `palette`: Color Painting
+- `palette`: Color Reveal
 
 # Sample Models
 - Brian's Brain: Rewritten erasing function for NLW compatibility.
@@ -26,6 +26,7 @@ Changes since the release of NetLogo 6.2.0 on December 23, 2020
 
 # Code Examples
 - `gis` – GIS General Examples: Rewritten to take advantage of new primitives released in `gis` v1.3.0.
+- `palette` – Palette Example: Rewritten to take advantage of new primitives release in `palette` v2.0.0.
 
 # Infrastructure
 - The NetLogo/models repo is now built via GitHub actions rather than a custom build server.
