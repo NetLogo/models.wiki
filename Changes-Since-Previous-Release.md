@@ -5,6 +5,10 @@ Changes since the release of NetLogo 6.2.0 on December 23, 2020
 - Robotic Factory
 - Taxi Cab
 
+# New Curricula Models:
+- CT-STEM:
+  - Calorimetry
+
 # New Code Examples:
 - `palette`: Color Bubbles
 - `palette`: Color Painting
