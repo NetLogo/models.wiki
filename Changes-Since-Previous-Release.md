@@ -2,7 +2,6 @@ Changes since the release of NetLogo 6.2.0 on December 23, 2020
 
 # New Sample Models:
 - River Meanders
-- Robotic Factory
 - Taxi Cab
 
 # New Curricula Models:
