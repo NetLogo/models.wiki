@@ -2,6 +2,7 @@ Changes since the release of NetLogo 6.2.0 on December 23, 2020
 
 # New Sample Models:
 - River Meanders
+- Robotic Factory
 - Taxi Cab
 
 # New Curricula Models:
@@ -16,6 +17,7 @@ Changes since the release of NetLogo 6.2.0 on December 23, 2020
 # Sample Models
 - Brian's Brain: Rewritten erasing function for NLW compatibility.
 - Crystallization Basic: Fixed issue where world size depended on `height` rather than `width`.
+- Geometron Top-Down: Promoted from `unverified`. Updated INTERFACE, INFO, and CODE tabs.
 - Kaleidoscope: Promoted from `unverified`. Updated INTERFACE, INFO, and CODE tabs.
 - Lattice Gas Automaton: Mouse movement moved to a forever button for NLW compatibility.
 - Life: Rewritten erasing function for NLW compatibility.
