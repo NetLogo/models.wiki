@@ -3,6 +3,7 @@ Changes since the release of NetLogo 6.2.0 on December 23, 2020
 All external URLs in models' INFO tabs were validated resulting in URL updates to 15 models.
 
 # New Sample Models:
+- Limited Order Book
 - River Meanders
 - Robotic Factory
 - Taxi Cab
