@@ -2,22 +2,32 @@ Changes since the release of NetLogo 6.2.2 on December 2021
 
 All external URLs in models' INFO tabs were validated resulting in URL updates to 15 models.
 
-# New Sample Models:
+# New Models
+
+## New Sample Models:
 - Slime Mold Network
 - Virus Using Discrete Event Simulator (cross-listed in code examples for time extension)
 - Distribution Center Discrete Event Simulator (cross-listed in code examples for time extension)
 
-# New Curricula Models:
+## New Curricula Models:
 - CT-STEM:
   - Habitat Preference
 
-# New Code Examples:
+## New Code Examples:
 - `time`: Logotimes Example
 - `time`: Discrete Event Whack-a-Mole
 
-# Sample Model Changes
+
+# Bug Fixes and Minor Changes 
+
+## Sample Model Changes
 - PNoM 4 Virtual Syringe Force Graph: fixed a bug that was causing an error
 - Taxi Cabs: Fixed Dongping Zhang's name in the credits
+- Turbulence: Cross list under CS/CA. 
+- Tree Simple: Changed `init-x slider` min/max to -100/100. Before the range was -125 to 125, but this caused an error
+- Traffic Basic: Changed  `speed-limit` and `speed-min` from agent variables to be globals.
+- Urban Suite - Cells: Changed the name of the  `go * 80`  button to `go * 40`  which is the actual number of times it had the model go. 
+- CA 1D Rule 30 - Improved the info tab to note that Rule 30 has been used as random number generator and how that is done.
 
 # Curricula Models Changes:
 - Kidney Reabsorption: Some improvements to the info ta
