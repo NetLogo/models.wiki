@@ -1,6 +1,5 @@
 Changes since the release of NetLogo 6.2.2 on December 2021
 
-All external URLs in models' INFO tabs were validated resulting in URL updates to 15 models.
 
 # New Models
 
