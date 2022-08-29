@@ -20,7 +20,6 @@ Changes since the release of NetLogo 6.2.2 on December 2021
 ### Bug Fixes and Minor Changes 
 
 #### Sample Model Changes
-- PNoM 4 Virtual Syringe Force Graph: fixed a bug that was causing an error
 - Taxi Cabs: Fixed Dongping Zhang's name in the credits
 - Turbulence: Cross list under CS/CA. 
 - Tree Simple: Changed `init-x slider` min/max to -100/100. Before the range was -125 to 125, but this caused an error
@@ -29,6 +28,7 @@ Changes since the release of NetLogo 6.2.2 on December 2021
 - CA 1D Rule 30 - Improved the info tab to note that Rule 30 has been used as random number generator and how that is done.
 
 #### Curricula Models Changes:
+- PNoM 4 Virtual Syringe Force Graph: fixed a bug that was causing an error
 - Kidney Reabsorption: Some improvements to the info ta
 
 #### Code Examples Changes
