@@ -27,7 +27,7 @@ Changes since the release of NetLogo 6.2.2 on December 2021
 - Urban Suite - Cells: Changed the name of the  `go * 80`  button to `go * 40`  which is the actual number of times it had the model go. 
 - CA 1D Rule 30 - Improved the info tab to note that Rule 30 has been used as random number generator and how that is done.
 
-#### Curricula Models Changes:
+#### Curricular Models Changes:
 - PNoM 4 Virtual Syringe Force Graph: fixed a bug that was causing an error
 - Kidney Reabsorption: Some improvements to the info ta
 
