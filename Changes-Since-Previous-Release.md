@@ -26,14 +26,14 @@ Changes since the release of NetLogo 6.2.2 on December 2021
 - CA 1D Rule 30 - Improved the info tab to note that Rule 30 has been used as random number generator and how that is done.
 
 ### Curricular Models Changes:
-- PNoM 4 Virtual Syringe Force Graph: fixed a bug that was causing an error
+- PNoM 4 Virtual Syringe Force Graph: fixed a bug that produced an error message.
 - Kidney Reabsorption: Some improvements to the info ta
 
 ### Code Examples Changes
 - 
 
 ### Newly Verified Models
-- The suite of prisoner's dilemma models have been in the model's library for a long time but were previously "unverified." They have been reviewed/verified and moved into the main Social Science folder. 
+- The suite of prisoner's dilemma models have been in the models library for a long time but were previously "unverified." They have been reviewed/verified and moved into the main Social Science folder. 
 
 # Complete Release Notes
 For complete release notes on the Library, [please visit the NetLogo release notes page.](http://ccl.northwestern.edu/netlogo/docs/versions.html)
