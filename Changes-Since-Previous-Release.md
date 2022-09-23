@@ -8,6 +8,7 @@ Changes since the release of NetLogo 6.2.2 on December 2021
 - Distribution Center Discrete Event Simulator (cross-listed in code examples for time extension)
 - Hydrogen Gas Production
 - CA 1D-Squaring
+- Molecular Dynamics Lennard-Jones
 
 ### New Curricula Models:
 - CT-STEM:
