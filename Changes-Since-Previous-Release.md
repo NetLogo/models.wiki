@@ -7,6 +7,7 @@ Changes since the release of NetLogo 6.2.2 on December 2021
 - Virus Using Discrete Event Simulator (cross-listed in code examples for time extension)
 - Distribution Center Discrete Event Simulator (cross-listed in code examples for time extension)
 - Hydrogen Gas Production
+- CA 1D-Squaring
 
 ### New Curricula Models:
 - CT-STEM:
