@@ -272,7 +272,23 @@ Use just one semicolon (`;`) to introduce comments. Some NetLogo models adhere t
 
 ## Label global and agent variables
 
-Every global variable and every turtle or patch variable should have a short comment (usually just one line) saying what it is for. The comment should give some indication of whether the variable holds a number or a string or an agentset or what. (Note that saying e.g. "how many" is sufficient to convey that it's a number.)
+Every global variable and every turtle or patch variable should have a short comment (usually just one line) saying what it is for. The comment should give some indication of whether the variable holds a number or a string or an agentset or what. (Note that saying e.g. "how many" is sufficient to convey that it's a number.) Here are some examples:
+
+```
+globals [
+  %infected            ;; what % of the population is infectious
+  %immune              ;; what % of the population is immune
+  lifespan             ;; the lifespan of a turtle
+  chance-reproduce     ;; the probability of a turtle generating an offspring each tick
+  carrying-capacity    ;; the number of turtles that can be in the world at one time
+  immunity-duration    ;; mean number of weeks immunity lasts
+]
+
+turtles-own [
+  status  ;; equals one of "susceptible" (healthy but not immune), "infected" (sick and infectious), or "immune" (healthy and immune)
+  age     ;; how many years old the turtle is
+]
+```
 
 ## Identify turtle and patch procedures
 
