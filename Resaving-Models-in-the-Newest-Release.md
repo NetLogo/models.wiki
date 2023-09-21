@@ -1,67 +1,29 @@
-Note: if you'd like to use the Models Resaver, you need to be working on the `models` module of the larger NetLogo/NetLogo repo. To do that, follow the below:
+When a new NetLogo release goes out it's necessary to update the models library versions to match.  It's usually not an urgent thing, but it's best to be done not long after the release.  This only needs to be done for final releases, not betas or release candidates.
 
-```bash
-$ git clone -b hexy https://github.com/NetLogo/NetLogo.git NetLogo
-$ cd NetLogo
-```
+During the actual release process the models will automatically be updated to hold versions matching the release.  This includes beta versions, like `NetLogo 6.3.0-beta1` and similar.  These are committed by the release devs on a branch in the models repository and they are tagged with a git tag so they can be referenced for posterity as the actual models that went out with the release.  This process for the release devs is the same for a final release; they put the released changes on a branch and tag it for posterity.  The release devs do not handle the final updating of the main branch of the models repo after a final release.
 
-This will put the NetLogo code in the `NetLogo` directory. In the steps that follow, you will have to run some commands from the `NetLogo` directory and other commands from the `models` directory under it. To make clear which location you have to run them from, we will try to prefix commands with either a `NetLogo$` or a `NetLogo/models$` prompt.
+As of NetLogo 6.4, the resaver has been made available in the models repository itself, so it's not necessary to use the NetLogo repo at all to get the models updated.  Three things have to be updated for this to work:
 
-Don't forget the `-b hexy` part of the `git clone` command. This will tell git to get the `hexy` branch
+1. Update the `netLogoVersion` setting in the `build.sbt` file to the release version.  The release devs should publish this dependency as part of their work.
+2. Update the version in the `VersionTests.scala` file to match the release version.
+3. Update the models themselves using the `ModelResaver` for 2D and 3D using these two sbt commands (run separately):
+  - `runMain org.nlogo.models.ModelsResaver`
+  - `runMain org.nlogo.models.ModelsResaver3d`
 
-At this point, your `models` directory will be created, but empty. To download the content from the models repo, do:
-
-```text
-NetLogo$ git submodule update --init
-```
-
-This will initialize and update all the NetLogo submodules, including the models library but also the bundled extensions, Behviorsearch, and the Mathematica-Link.
-
-At this point, you should try to build NetLogo:
-
-```text
-NetLogo$ ./sbt all
-```
-
-Hopefully, all will go well. If it doesn't, visit the [Building NetLogo wiki page](https://github.com/NetLogo/NetLogo/wiki/Building).
-
-## Resave models in the library with the latest NetLogo version
-
-This step requires that the NetLogo version you just cloned be identified as the version we are about to release, not as the previous one. You can check that by running NetLogo (NetLogo$ ./sbt run) and looking at the **About** item in the **Help** menu or by running:
-
-```text
-NetLogo$ head -1 resources/system/version.txt
-```
-
-If the version number is not updated yet, ask someone from the dev team.
-
-This step is handled by a `ModelResaver` object in the `org.nlogo.tools` package. To run it, fire up sbt:
-
-```text
-NetLogo$ ./sbt
-```
-
-This will take you to the sbt command prompt, indicated by a `>`. Now run the `ModelResaver`:
-
-```text
-> netlogo/test:runMain org.nlogo.tools.ModelResaver
-```
-
-It opens and saves all models in the library, excluding 3D models. To resave the 3D models, you will need to run it again separately, starting sbt with `./sbt -Dorg.nlogo.is3d=true`.
-
-It's possible that you see some error message during the process (e.g., "MIDI is not available") but those should not interfere with the process. If some models truly fail, you should get a list of `FAILED MODELS:` at the end.
+It's possible that you see some error message during the process (e.g., "MIDI is not available") but those should not interfere with the process. If some models truly fail, you should get a list of `FAILED MODELS:` at the end.  Ideally any issues would've already been encountered and resolved by the release devs, so feel free to ask them if you run into anything odd.
 
 Assuming the model repo was clean when you started (it should be), you can check what the script actually did to your model files by going back to the `models` repo and running:
 
 ```text
-NetLogo/models$ git diff
+models$ git status
+models$ git diff
 ```
 
-If all looks well, just commit everything:
+If all looks well, just commit everything and push it up on a branch to run the automated tests:
 
 ```text
-nl/models$ git add -A
-nl/models$ git commit -m "update model version numbers"
+models$ git add -a
+models$ git commit -m "Update model versions for NetLogo 6.4.0"
 ```
 
-Resaving all the models like that with require regenerating all the model checksums (which is required for a full release of NetLogo.
+After this is merged to the main branch you can notify the NetLogo devs and they'll handle making sure the models library in the NetLogo repo is up-to-date with these changes.
