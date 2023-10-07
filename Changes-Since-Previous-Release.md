@@ -2,8 +2,9 @@ Changes since the release of NetLogo 6.3.0 on September 2022
 
 
 ### New Sample Models:
-- Current in a Semiconductor 
 - Food Reward Learning
+- Current in a Semiconductor 
+- Radical Polymerization with Chains
 
 
 ### New Curricula Models:
