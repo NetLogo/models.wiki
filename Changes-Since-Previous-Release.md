@@ -7,6 +7,7 @@ Changes since the release of NetLogo 6.3.0 on September 2022
 - Radical Polymerization with Chains
 - Food Reward Learning
 - Baldwin Effect
+- Chloroplasts and Food
 
 
 ### Sample Model Changes
