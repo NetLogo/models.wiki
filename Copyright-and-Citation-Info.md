@@ -31,7 +31,7 @@ All this information is stored directly in the model file.
 
 Here are the main things about which you need to know:
 
-- The [legal snippet](#the-legal-snippet) is needed to specify some of this information.
+- The [legal snippet](#the-legal-snippet) is needed to specify some of this information (this is then handled in [LegalInfo.scala](https://github.com/NetLogo/models/blob/33f73df89c8b6260dd0c3eecffce8fd287def971/src/main/scala/org/nlogo/models/LegalInfo.scala#L95))
 - Once you have a legal snippet, this information can be automatically generated using the [Notarizer](#the-notarizer).
 - Once the information is generated, [automated tests](#the-automated-tests) check that it is not accidentally modified.
 
