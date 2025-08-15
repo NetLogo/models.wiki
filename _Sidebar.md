@@ -6,6 +6,7 @@
  * [[The CODE Tab]]
 
 Models Library Editing
+ * [[Notes on Model Czar Process]]
  * [[Changes Since Previous Release]]
  * [[Reviewing a Model for the Library]]
  * [[Template Letter for Requesting a Review of a Model]]
