@@ -97,6 +97,11 @@ And now you should be off to the races!
 
 ### Run NetLogo models
 ```sbt test```
+
+To test an individual model:
+- If the model name has no spaces in it, run `testOnly * -- -Dmodel=name` from inside `sbt`, where `name` is the name of the model
+- If the name has spaces wrap the whole command in double quotes: `testOnly * -- "-Dmodel=name with spaces"` where `name with spaces` is the name of the model.
+
 ### Run NetLogo 3D models
 ```sbt -Dorg.nlogo.is3d=true```
 
