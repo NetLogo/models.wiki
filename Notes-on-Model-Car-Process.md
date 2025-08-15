@@ -25,6 +25,7 @@
 **To run a single test on all the models**:
 - Run`testOnly *NameOfTest` where `NameOfTest` is the filename of the test such as `LegalInformationTests`
 
+More info at [[Automated Tests]]
 
 ## Handing certain failing tests and exceptions to tests
 ### Preview images for models library
@@ -46,7 +47,7 @@ Add the model in `src/test/scala/org/nlogo/models/CodeTests.scala` if needed.
 Update here: https://github.com/NetLogo/models/blob/2bfb84e92b367f312e397338e27a4c85889f13a0/src/test/scala/org/nlogo/models/UpdateModeTests.scala#L7
 
 ## Cross-listing models
-If a model should be listed in more than one folder, update `crossReference.conf` with where it should be cross-listed. 
+If a model should be listed in more than one folder, update `crossReference.conf` with where it should be cross-listed. See [[Models Cross Referencing]]
 
 ## Non-tick based updates
 https://github.com/NetLogo/models/blob/2bfb84e92b367f312e397338e27a4c85889f13a0/src/test/scala/org/nlogo/models/UpdateModeTests.scala#L7
