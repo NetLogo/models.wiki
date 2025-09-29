@@ -9,6 +9,7 @@
 	- pull from main: `git pull origin main`
 - put model files in the proper folder (e.g., Sample Models/Social Science)
 - Run the Notarizer to notarize the model ([see here](https://github.com/NetLogo/models/wiki/Copyright-and-Citation-Info#the-notarizer))
+    - What is notarizer ...
 - Start running tests, and they will then remind you what steps to fix all the tests. (see Running tests section below)
 - After all tests are passing, then update [Changes Since Previous Release](https://github.com/NetLogo/models/wiki/Changes-Since-Previous-Release) with the what has been updated. 
 	- Once a new release goes out, you can clear [Changes Since Previous Release](https://github.com/NetLogo/models/wiki/Changes-Since-Previous-Release)  since all that information is now officially in the release notes and we don't need to track it separately any more. 
