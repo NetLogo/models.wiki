@@ -21,11 +21,15 @@ This is a page for keeping track of models which are currently being reviewed or
 
 ## Models we would potentially like to get in 
 - A social force model such as https://github.com/shingkid/crowd-evacuation-simulation
+- there are still some CT-STEM models that didn't make it in. See this [github repo](https://github.com/jamie7533/CT-STEM-Model-Review) and [this spreadsheet](https://docs.google.com/spreadsheets/d/1BjN40mD-yV3Ei7ajco1EzGQhChix3W4SNJCrneqSlIM/edit#gid=0https://docs.google.com/spreadsheets/d/1BjN40mD-yV3Ei7ajco1EzGQhChix3W4SNJCrneqSlIM/edit#gid=0). 
 
 ## Code Examples we might want to add
 - Anonymous procedures - See if State Machine Example is good enough or if we should add another code example. There are also discrete event schedule examples. 
 
-## Extension example models we might want to add
+## Small changes to make 
+- 
+
+# Extension example models we might want to add
 ### nw - models to potentially add
 - nw/demo/Giant Component - Network Extension Version.nlogo
 - nw/demo/Small Worlds - Network Extension Version.nlogo
