@@ -1,6 +1,6 @@
 # Reviewing a Model Before it goes in the library
-- Sample Models go through full review ([[Reviewing a Model for the Library]]) and can be rejected from the library
-- Curricular models should have a review, but the standard is lower
+- Sample Models go through full review ([[Reviewing a Model for the Library]]) and can be rejected from the library. 
+- Curricular models should have a review, but the standard is lower (Curricular models are typically only submitted by CCL people)
 - Code examples don't need external review
 
 # Adding a model to the repo (after it has been reviewed)
@@ -9,10 +9,10 @@
 	- pull from main: `git pull origin main`
 - put model files in the proper folder (e.g., Sample Models/Social Science)
 - Run the Notarizer to notarize the model ([see here](https://github.com/NetLogo/models/wiki/Copyright-and-Citation-Info#the-notarizer))
-    - What is notarizer ...
+    - The Notarizer is what automatically fills in the HOW TO CITE and COPYRIGHT AND LICENSE information in the info tab.
 - Start running tests, and they will then remind you what steps to fix all the tests. (see Running tests section below)
-- After all tests are passing, then update [Changes Since Previous Release](https://github.com/NetLogo/models/wiki/Changes-Since-Previous-Release) with the what has been updated. 
-	- Once a new release goes out, you can clear [Changes Since Previous Release](https://github.com/NetLogo/models/wiki/Changes-Since-Previous-Release)  since all that information is now officially in the release notes and we don't need to track it separately any more. 
+- After all tests are passing, then update [[Changes Since Previous Release]] with the what has been updated and remove the model from [[Models in Review or Coming Up]] if it was listed there. 
+	- Once a new release goes out, you can clear [[Changes Since Previous Release]] since all that information is now officially in the release notes and we don't need to track it separately any more. 
 
 # Running tests
 **To test all the models** (often a good idea before adding the model):
