@@ -6,7 +6,7 @@ Coded information about how to generate these sections is now stored as an HTML 
 
     <!-- 2008 NIELS Cite: Sengupta, P. -->
 
-We call this the "legal snippet". You shouldn't have to touch it yourself.
+We call this the "legal snippet". You shouldn't have to touch it yourself. The relevant code is for it is in [LegalInfo.scala](https://github.com/NetLogo/models/blob/main/src/main/scala/org/nlogo/models/LegalInfo.scala). 
 
 What it means for you:
 
@@ -89,7 +89,7 @@ Some models are automatically handled specially, depending on their name or the 
 - `Curricular Models` (Most models in "Curricular models" are copied at release time from other directories.  These copyrights only affect the models that are directly committed to "Curricular models".)
 
 # The Notarizer
-The Notarizer is what automatically fills in the HOW TO CITE and COPYRIGHT AND LICENSE information in the info tab.
+The Notarizer is what automatically fills in the HOW TO CITE and COPYRIGHT AND LICENSE information in the info tab based on the HTML comment. 
 
 There are three main reasons why you would need to run the Notarizer:
 
@@ -104,6 +104,7 @@ In any case, it should be as simple as running:
 from the `models` repo.
 
 There are no options to notarize a single model (although you could do it from the Scala console): since all models should always match the output of the notarizer, it's better to run it on all models and catch any discrepancies right away (usually with `git diff`). It runs quick anyway.
+
 
 # The automated tests
 
