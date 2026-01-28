@@ -89,6 +89,7 @@ Some models are automatically handled specially, depending on their name or the 
 - `Curricular Models` (Most models in "Curricular models" are copied at release time from other directories.  These copyrights only affect the models that are directly committed to "Curricular models".)
 
 # The Notarizer
+The Notarizer is what automatically fills in the HOW TO CITE and COPYRIGHT AND LICENSE information in the info tab.
 
 There are three main reasons why you would need to run the Notarizer:
 
