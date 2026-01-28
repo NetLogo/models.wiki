@@ -1,13 +1,18 @@
 # Outline of the full process
-- **Someone submits a model**: usually someone affiliated with CCL/NetLogo but not always
-- **Pre-review**: do a quick check they seem to be following the [[NetLogo Style Guide]]. If not, tell them to fix that and resubmit. If it is just one or two very small things, you could just fix it yourself. 
-- **Send to a reviewer**: Ask someone in CCL/NetLogo to review. Adapt [[Template Letter for Requesting a Review of a Model]] as appropriate. 
+- **Someone submits a model** to czars@ccl.northwestern.edu usually someone affiliated with CCL/NetLogo but not always. 
+- **Pre-review**: do a quick check for the following 
+    - They seem to be following the [[NetLogo Style Guide]]. If not, tell them to fix that and resubmit. If it is just one or two very small 
+things, you could just fix it yourself. 
+    - Functionality is as described. If not, ask them to improve description. 
+    - The model is interesting, informative, and does not duplicate existing models in the library. If not, tell them it isn't a good fit for that reason. 
+- **Send to a reviewer**: Ask someone in CCL/NetLogo to review (cc czars@ccl.northwestern.edu). Adapt [[Template Letter for Requesting a Review of a Model]] as appropriate. 
     - We want to spread the work out, so don't always ask the same person
     - Ideally the person has some understanding of the disciplinary content in the model
-- **Send review back to the modeler**: If the model was accepted, sometimes there are changes that are requested before going into the library. Usually they are optional. The modeler can choose whether to do them or not. If they are required, then they need to do them and resubmit. 
-- **Add model to the repo**: follow the instruction below
+- **Send review back to the modeler**: If the model was accepted, sometimes there are changes that are requested before going into the library. The modeler should send back an updated model to czars@ccl.northwestern.edu and any other responses they have (e.g., maybe they disagree with a suggestion from the reviewer and then the Czar can decide what to do). 
+- **Add model to the repo** once it has passed review by following the instructions below. 
 - **Update wiki**: update both [[Changes Since Previous Release]] to include the newly added model and remove it from [[Models in Review or Coming Up]] if it was there. 
 
+**note**: all models library related communications should have czars@ccl.northwestern.edu cc'd on the emails. 
 
 # Reviewing a Model Before it goes in the library
 - Sample Models go through full review ([[Reviewing a Model for the Library]]) and can be rejected from the library. 
