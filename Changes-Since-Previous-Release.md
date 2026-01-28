@@ -1,21 +1,33 @@
-Changes since the release of NetLogo 6.3.0 on September 2022
+Changes since the release of NetLogo 7.0.3 on November 2025
 
 
 ### New Sample Models:
-- Current in a Semiconductor 
-- Radical Polymerization with Chains
-- Food Reward Learning
-- Baldwin Effect
-- Chloroplasts and Food
+- 
+
+### New 3D Sample Models
+- 
+
+### New Curricular Models
+- 
+
+### New Code Examples
+- 
 
 
 ### Sample Model Changes
-- Fixed a minor issue in the Monte Carlo Lennard-Jones model
-- Renamed Prisoner's Dilemma models from "PD" to "Prisoner's Dilemma" and clarified that "confess" means "defect" in the info tab.
-- Polymer dynamics model info tab was edited to indicate that this is not strictly speaking a cellular automata. 
-- Wolf Sheep Predation was updated to include BehaviorSpace experiments that use the new BehaviorSpace features
-- Anisogomy model was updated and improved
+- 
 
+### Curricular Models Changes
+- 
+
+### Code Example Changes
+- 
+
+### Newly Verified Models
+- 
+
+# In process
+See [[Models in Review or Coming Up]] for models that are currently in review or potentially coming up for review. 
 
 # Complete Release Notes
-For complete release notes on the Library, [please visit the NetLogo release notes page.](http://ccl.northwestern.edu/netlogo/docs/versions.html)
+For complete release notes on the Library, [please visit the NetLogo release notes page.](https://docs.netlogo.org/versions)
