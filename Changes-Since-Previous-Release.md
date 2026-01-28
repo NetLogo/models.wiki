@@ -1,4 +1,4 @@
-Changes since the release of NetLogo 7.0.3 on November 2025
+Changes since the release of NetLogo 7.0.3 on November 2025. After the next release, the models can be removed (just leave the headings) as those updates will have been added to the release notes for that release. 
 
 
 ### New Sample Models:
