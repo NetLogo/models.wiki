@@ -1,4 +1,4 @@
-This is a page for keeping track of models which are currently being reviewed or in the queue to be reviewed. 
+This is a page for keeping track of models which are currently being reviewed or in the queue to be reviewed. When a model is added to the library, remove it from here and add it to [[Changes Since Previous Release]]
 
 ## In process
 - 
