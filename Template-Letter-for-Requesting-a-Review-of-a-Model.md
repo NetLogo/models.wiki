@@ -4,7 +4,7 @@ As a recent submitter to the Models Library, we'd like to request your help revi
 
 If possible, could you please return the reviewed model to me by <--Two Weeks--> (earlier is better!)?
 
-You should refer to the NetLogo style guide while reviewing. It's located here: https://github.com/NetLogo/models/wiki/Style-Guide.
+You should refer to the NetLogo style guide while reviewing. It's located here: https://github.com/NetLogo/models/wiki/NetLogo-Style-Guide.
 
 If you have comments for the author that need to be "in-line", in either the code or info tabs, make sure to surround your comments by triple curly braces (e.g. {{{ comments }}}). This is so the model author can quickly search for any comments you might have.
 
