@@ -2,17 +2,19 @@
 
 The HOW TO CITE and COPYRIGHT AND LICENSE used to _not_ be included in models stored in the GitHub repository. As of June 2015, they are (see https://github.com/NetLogo/models/pull/67 for details).
 
-Coded information about how to generate these sections is now stored as an HTML comment at the very end of the info tab. E.g.:
+Coded information about how to generate these sections is now stored as an XML element called `citation`. It contains three attributes, `year1`, `year2`, and `cite`. `year1` is the only required attribute, representing the copyright year of the model. `year2` is optional, and is only for models converted from StarLogoT. `cite` is also optional, and can contain any text indicating the model's collaborators. The `citation` element can contain 0 or more `keyword` elements as children, each of which has no attributes and contains as its inner text one of the [special keywords](#special-keywords).
 
-    <!-- 2008 NIELS Cite: Sengupta, P. -->
-
-We call this the "legal snippet". You shouldn't have to touch it yourself. The relevant code is for it is in [LegalInfo.scala](https://github.com/NetLogo/models/blob/main/src/main/scala/org/nlogo/models/LegalInfo.scala). 
+```xml
+<citation year1="1997" year2="2002">
+  <keyword>specialCE</keyword>
+</citation>
+```
 
 What it means for you:
 
 - If HOW TO CITE and COPYRIGHT AND LICENSE sections are already there, don't touch them. If you make any accidental changes, an automated test will complain when your model is pushed back to the repo. (No big deal. We'll just roll back the changes.)
 
-- If it _needs_ to be changed, tell the current Models Czar about it. We'll take care of modifying the legal snippet and/or the generation script.
+- If it _needs_ to be changed, tell the current Models Czar about it. We'll take care of modifying the citation element and/or the generation script.
 
 - If it's a new model, don't put anything there. We'll take care of it.
 
@@ -31,30 +33,9 @@ All this information is stored directly in the model file.
 
 Here are the main things about which you need to know:
 
-- The [legal snippet](#the-legal-snippet) is needed to specify some of this information (this is then handled in [LegalInfo.scala](https://github.com/NetLogo/models/blob/33f73df89c8b6260dd0c3eecffce8fd287def971/src/main/scala/org/nlogo/models/LegalInfo.scala#L95))
-- Once you have a legal snippet, this information can be automatically generated using the [Notarizer](#the-notarizer).
+- The citation element is needed to specify some of this information (this is then handled in [LegalInfo.scala](https://github.com/NetLogo/models/blob/33f73df89c8b6260dd0c3eecffce8fd287def971/src/main/scala/org/nlogo/models/LegalInfo.scala#L95))
+- Once you have a citation element, this information can be automatically generated using the [Notarizer](#the-notarizer).
 - Once the information is generated, [automated tests](#the-automated-tests) check that it is not accidentally modified.
-
-# The legal snippet
-
-(Note: before https://github.com/NetLogo/models/pull/54, things were very different. This page describes the New Way.)
-
-The legal snippet tells the Notarizer and the automated test what copyright and citation information should look like. The legal snippet should be the very last line of the info tab. It should be contained in an HTML comment tag and look something like this:
-
-    <!-- 2008 NIELS Cite: Sengupta, P. -->
-
-Since it is an HTML comment, it will only be shown when the info tab is in "edit" mode.
-
-Here is the regex used to validate the format of the snippet:
-
-    <!-- (\d\d\d\d)( \d\d\d\d)?(( \w+)*)( Cite: .*)? -->
-
-The content of the legal snippet is as follows:
-
-- The copyright year of the model.
-- Optionally, a second year. This is only for models converted from StarLogoT. In this case, the first year is the original's copyright year (which becomes the NetLogo version's copyright year as well) and the second year is the year of conversion.
-- Zero or more special keywords (see below).
-- Optionally, the keyword `Cite: `, which should always appear last and be followed by a colon and the names of the collaborators: `<lastname>, <firstinitial>`. It is OK to add multiple names in a single line. Uri need not be included if is the only author or the last author: he will be added automatically. He needs to be specified explicitly only if someone else is the last author, e.g.: `<!-- 2006 Cite: Wilensky, U., Rand, W. -->`.
 
 ## Special keywords
 
